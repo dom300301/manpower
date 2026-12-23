@@ -86,6 +86,7 @@ details summary{cursor:pointer;color:var(--accent)}
    <li>比率依準則第 5、6 條計算：簡任÷薦任、委任÷各官等員額總數；跨列官等依第 6 條拆算；警察、軍職、師級、特任、比照者不計。</li>
    <li>主管／非主管以職稱判定（…長、主任），第 8 條「薦任第七職等以下」以職務列等上限 ≤ 7 計；第 9 條第 5 款二級單位主管以科長員額計。這三項假設待與銓敘部試算表核對。</li>
    <li>114 年 12 月 4 日前核備之編制表，依第 12 條得於下次修編時再調整；「舊制」欄供判斷是否為修正前已不符。</li>
+   <li>第 7 條已於 115 年 11 月 25 日修正（考臺銓一字第 11500042801 號令）：刪除原第 1 項「員額 30 人以上應置委任第一至三職等職稱之最低員額」，原第 2、3 項遞移為第 1、2 項。本系統已停用原 R4 規則，R5、R6 內容不變，條次改為第 7 條第 1、2 項。</li>
    <li>各機關經考試院同意之例外（第 13 條）本版未納入；不符者請先查明有無同意紀錄。</li>
    <li>C 開頭的規則是考試院歷年核議標準（通案決議），多數為「需確認」性質：系統只能從編制表判讀表面條件，立法院附帶決議、預算員額、組改前列等、全國唯一業務等仍需人工判斷。</li>
    <li>資料已套用組織法規查詢系統的人工補登（org-compare/manual_fixes.json），例如公務人力發展學院補登之科員 32 人。</li>
@@ -114,11 +115,10 @@ function splitRow(guan,zhi,n,rem){guan=(guan||'').trim();zhi=(zhi||'').trim();re
 const MGR=/(?:長|主任|主任委員|主席|總裁|司令|委員長|執行長|主任秘書|秘書長|總工程司|主任工程司)$/;
 const isMgr=t=>MGR.test(t)&&!/主任管理員|主任管制員|主任報務員|主任航務員|主任氣象員|管理員$|護理長/.test(t);
 const pct=(a,b)=>b?Math.round(a/b*1000)/10:null;
-// 規則子集（模擬用）：R1 R2 R4 R5 R7 R3b
-function evalRows(rows,lv,K,W,J7){let w=0,j=0,k=0,tot=0;const cov=new Set();let low13=0,w45=0,base=0,jn=0,jl=0;
+// 規則子集（模擬用）：R1 R2 R5 R7 R3b（原 R4 依 115.11.25 修正之第7條刪除，不再檢核）
+function evalRows(rows,lv,K,W,J7){let w=0,j=0,k=0,tot=0;const cov=new Set();let w45=0,base=0,jn=0,jl=0;
  rows.forEach(r=>{const n=+r.員額||0;const s=splitRow(r.官等,r.職等,n,r.備註);r._s=s;w+=s.w;j+=s.j;k+=s.k;if(!s.in)return;tot+=n;const g=gradesOf(r.職等);const guan=(r.官等||'').trim();
   if(!(r.職稱===rows[0].職稱&&rows.indexOf(r)===0)&&!/次長$|副主任委員$/.test(r.職稱)&&!(r.職稱==='副'+rows[0].職稱))g.forEach(x=>cov.add(x));
-  if(guan==='委任'&&g.size&&Math.max(...g)<=3)low13+=s.w;
   if(guan==='委任'&&g.size===2&&g.has(4)&&g.has(5))w45+=n;
   if(guan==='委任或薦任'&&g.has(5))base+=n;
   if(!isMgr(r.職稱)){jn+=s.j;if(g.size&&Math.max(...g)<=7)jl+=s.j}});
@@ -126,7 +126,6 @@ function evalRows(rows,lv,K,W,J7){let w=0,j=0,k=0,tot=0;const cov=new Set();let 
  if(tot<12){F.push(['R1','簡任比率',sj,'—','不適用','未滿12人']);F.push(['R2','委任比率',sw,'—','不適用','未滿12人'])}
  else{if(K===''||K==null)F.push(['R1','簡任比率',sj,'—','不適用','不訂簡任比率']);else{const ok=sj!=null&&sj<=K;F.push(['R1','簡任比率',`${k}÷${j}=${sj}%`,`≤${K}%`,sj==null?'需確認':ok?'符合':'不符',ok||sj==null?'':`簡任需減${k-Math.floor(K/100*j)}人或薦任需增${Math.ceil(k/(K/100))-j}人`])}
   const ok2=sw>=W;F.push(['R2','委任比率',`${w}÷${tot}=${sw}%`,`≥${W}%`,ok2?'符合':'不符',ok2?'':`委任需增${Math.ceil(W/100*tot)-w}人`])}
- if(tot>=30){const need=tot<100?1:2;F.push(['R4','委任一至三職等員額',low13,`≥${need}`,low13>=need?'符合':'不符',low13>=need?'':`需增${need-low13}人`])}
  if(tot>=12){const need=base?Math.ceil(base/12):0;F.push(['R5','委四至五職稱員額',`${w45}（委五或薦六至七 ${base}×1/12）`,`≥${need}`,w45>=need?'符合':'不符',w45>=need?'':`需增${need-w45}人`])}
  if(tot>=20){const p=pct(jl,jn);const ok=p!=null&&p>=J7;F.push(['R7','薦七以下薦任非主管比率',`${jl}÷${jn}=${p}%`,`≥${J7}%`,p==null?'需確認':ok?'符合':'不符',ok||p==null?'':`需增${Math.ceil(J7/100*jn)-jl}人`])}
  if(cov.size){const lo=Math.min(...cov),hi=Math.max(...cov);const gaps=[];for(let g=lo;g<=hi;g++)if(!cov.has(g))gaps.push(g);F.push(['R3b','官等職等接續',gaps.length?'缺'+gaps.join('、'):'無跳空','無跳空',gaps.length?'不符':'符合',''])}
@@ -170,7 +169,6 @@ function runSim(){const rows=readSim();if(!rows.length){$('#simout').innerHTML='
  const bad=after.F.filter(f=>f[4]==='不符');
  if(bad.length){h+='<h3>調整方向（供參）</h3><ul class="small">';bad.forEach(f=>{if(f[0]==='R1'){const cand=rows.filter(r=>r._s&&r._s.k>0&&!isMgr(r.職稱)).sort((a,b)=>b._s.k-a._s.k).slice(0,5).map(r=>`${r.職稱}（簡任 ${r._s.k} 人）`);h+=`<li>簡任比率超過上限：${esc(f[5])}。可考慮調整的簡任非主管職稱：${cand.join('、')||'（無非主管簡任職稱，需動主管職務或增加薦任員額）'}；或改列「薦任至簡任」並以備註限制得列簡任人數。</li>`}
   if(f[0]==='R2')h+=`<li>委任比率低於下限：${esc(f[5])}。可將部分「委任或薦任」職稱改列委任，或增置委任第三至五職等、第四至五職等職稱。</li>`;
-  if(f[0]==='R4')h+=`<li>委任一至三職等職稱不足：${esc(f[5])}（書記等）。115.9.30 銓敘部已提刪除本項之修正草案，可視發布情形處理。</li>`;
   if(f[0]==='R5')h+=`<li>委任第四至五職等職稱不足：${esc(f[5])}（助理員、佐理員、助理工程員等）；組織結構特殊者應置委任第三至五職等職稱。</li>`;
   if(f[0]==='R7')h+=`<li>薦任第七職等以下薦任非主管不足：${esc(f[5])}。可增置科員、技士、組員等列薦任六至七職等之職稱，或將部分專員改列科員。</li>`;
   if(f[0]==='R3b')h+=`<li>官等職等跳空：${esc(f[2])}。請檢視是否缺少該職等之職稱，或敘明特殊原因（第 13 條）。</li>`});
