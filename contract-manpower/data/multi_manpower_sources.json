@@ -1,0 +1,3023 @@
+{
+ "built": "2026-12-23",
+ "pages": {
+  "約用人員": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+  "勞務承攬": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624"
+ },
+ "files": [
+  {
+   "kind": "約用人員",
+   "file": "100年第4季行政院及所屬各主管機關臨時人員人數.ods",
+   "period": "100年第4季",
+   "year": 100,
+   "quarter": 4,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/df6d292d-c1a4-498f-b2dc-2ab558f0b9e9.ods&nfix=&name=100%e5%b9%b4%e7%ac%ac4%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e5%90%84%e4%b8%bb%e7%ae%a1%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8.ods",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "d4d30758bf02eb9e9fbf0a351962a88e66fdd8ce94215899417c184f11190ebd",
+   "agencies": 41,
+   "reported_total": {
+    "合計": 29821
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）100年第4季（截至100年12月31日止）實際進用臨時人員人數填送行政院人事行政局（該局已於101年2月6日改制為行政院人事行政總處，以下簡稱本總處）彙整。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。 3、行政院消費者保護委員會配合行政院組織調整，已於101年1月1日併入行政院本部。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "101年第1季行政院及所屬各主管機關臨時人員人數.xls",
+   "period": "101年第1季",
+   "year": 101,
+   "quarter": 1,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/ec535581-890c-4bd6-a0d6-72bfec78b93e.xls&nfix=&name=101%e5%b9%b4%e7%ac%ac1%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e5%90%84%e4%b8%bb%e7%ae%a1%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "1c438a8f763ef817d26bd08dcc581171ef7d294c4464f0eabbf6659ab209955a",
+   "agencies": 40,
+   "reported_total": {
+    "合計": 30113
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）101年第1季（截至101年3月31日止）實際進用臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。 3、行政院消費者保護委員會配合行政院組織調整，已於101年1月1日併入行政院本部。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "101年第2季行政院所屬各主管機關臨時人員人數.xls",
+   "period": "101年第2季",
+   "year": 101,
+   "quarter": 2,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/9b367dee-6ea6-41ed-b9e8-cadb5af4131a.xls&nfix=&name=101%e5%b9%b4%e7%ac%ac2%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e6%89%80%e5%b1%ac%e5%90%84%e4%b8%bb%e7%ae%a1%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "19e0ac3cfab36c760d448796921c71bb9c62183af676c6df9a721ed3faf41325",
+   "agencies": 39,
+   "reported_total": {
+    "合計": 30487
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）101年第2季（截至101年6月30日止）實際進用臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "101年第3季行政院及所屬各主管機關臨時人員人數.xls",
+   "period": "101年第3季",
+   "year": 101,
+   "quarter": 3,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/3e4609fc-0685-4a29-8cd3-6ce1a992f4ee.xls&nfix=&name=101%e5%b9%b4%e7%ac%ac3%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e5%90%84%e4%b8%bb%e7%ae%a1%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "43ef8bff17e8052a631fc1c607042f6663ce8b2860713e469f84d51d8548648d",
+   "agencies": 39,
+   "reported_total": {
+    "合計": 31447
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）101年第3季（截至101年9月30日止）實際進用臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "101年第4季行政院及所屬各主管機關臨時人員人數.xls",
+   "period": "101年第4季",
+   "year": 101,
+   "quarter": 4,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/25c8bb40-23ab-4134-a059-7f40325ea5f9.xls&nfix=&name=101%e5%b9%b4%e7%ac%ac4%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e5%90%84%e4%b8%bb%e7%ae%a1%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "f8ce4c41d07bd7d9a143953034306ab5d7da94a7445b3150af80aef6b6e267ce",
+   "agencies": 39,
+   "reported_total": {
+    "合計": 31670
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）101年第4季（截至101年12月31日止）實際進用臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "102年第1季行政院及所屬各主管機關臨時人員人數.xls",
+   "period": "102年第1季",
+   "year": 102,
+   "quarter": 1,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/e971e272-26d7-44db-abba-7f355ea4e986.xls&nfix=&name=102%e5%b9%b4%e7%ac%ac1%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e5%90%84%e4%b8%bb%e7%ae%a1%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "da15c9ba81e42955e5fb57ab883bd235306e6533a7c5c893f9cf56ed70bb7ef9",
+   "agencies": 37,
+   "reported_total": {
+    "合計": 31948
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）102年第1季（截至102年3月31日止）實際進用臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "102年第2季行政院及所屬各主管機關臨時人員人數.xls",
+   "period": "102年第2季",
+   "year": 102,
+   "quarter": 2,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/9f582dd3-acd2-4ca7-a642-1bb8a2983378.xls&nfix=&name=102%e5%b9%b4%e7%ac%ac2%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e5%90%84%e4%b8%bb%e7%ae%a1%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "feb32f9987b7a401471722d27e1a313637f90935eefa50b0177be238a1369802",
+   "agencies": 37,
+   "reported_total": {
+    "合計": 32992
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）102年第2季（截至102年6月30日止）實際進用臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "102年第3季行政院及所屬各主管機關臨時人員人數.xls",
+   "period": "102年第3季",
+   "year": 102,
+   "quarter": 3,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/41fa9fc7-7828-4887-834c-b581e2cae4dc.xls&nfix=&name=102%e5%b9%b4%e7%ac%ac3%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e5%90%84%e4%b8%bb%e7%ae%a1%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "7d30d4a35204781caf957e3a93f21a91c91017ecffdff773c8e2534d52692e94",
+   "agencies": 37,
+   "reported_total": {
+    "合計": 33229
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）102年第3季（截至102年9月30日止）實際進用臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "102年第4季行政院及所屬各主管機關臨時人員人數.xls",
+   "period": "102年第4季",
+   "year": 102,
+   "quarter": 4,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/df5ad26b-90c4-4c9c-b458-8d863aac3347.xls&nfix=&name=102%e5%b9%b4%e7%ac%ac4%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e5%90%84%e4%b8%bb%e7%ae%a1%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "63c5d273dbde796bfff23842e243b6e82700f956b12104eea85135632854b786",
+   "agencies": 37,
+   "reported_total": {
+    "合計": 34196
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）102年第4季（截至102年12月31日止）實際進用臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。 3、配合行政院組織調整，上開表列原行政院研究發展考核委員會及原行政院經濟建設委員會於103年1月22日整併為國家發展委員會，原行政院勞工委員會於103年2月17日改制為勞動部。惟以本次係統計至102年12月31日止，爰仍以原機關名稱及人數計列。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "103年第1季行政院及所屬各主管機關臨時人員人數.xls",
+   "period": "103年第1季",
+   "year": 103,
+   "quarter": 1,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/c4d8f080-b617-4a25-8f93-0981c01bbc8c.xls&nfix=&name=103%e5%b9%b4%e7%ac%ac1%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e5%90%84%e4%b8%bb%e7%ae%a1%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "5c6c6564a2286b6a8492a0a1067f81e5b7347e37c5daeb9dcb8e118dab1d7534",
+   "agencies": 36,
+   "reported_total": {
+    "合計": 33770
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）103年第1季（截至103年3月31日止）實際進用臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "103年第2季行政院及所屬各主管機關臨時人員人數.xls",
+   "period": "103年第2季",
+   "year": 103,
+   "quarter": 2,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/054bb659-1da4-40df-9810-28e527df4f5c.xls&nfix=&name=103%e5%b9%b4%e7%ac%ac2%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e5%90%84%e4%b8%bb%e7%ae%a1%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "d1e677af7c501987057a7f22b9bdd155366ad5cab0538c06cf1ca3e33b2cd18e",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 33905
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）103年第2季（截至103年6月30日止）實際進用臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "103年第3季行政院及所屬各主管機關臨時人員人數.xls",
+   "period": "103年第3季",
+   "year": 103,
+   "quarter": 3,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/f9d40d88-6d99-455b-a477-87b5f2254c2c.xls&nfix=&name=103%e5%b9%b4%e7%ac%ac3%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e5%90%84%e4%b8%bb%e7%ae%a1%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "2763b19116f30ff2c998f3c3d7fd4c9afff75f70f1c89d77554230785a17cf84",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 34523
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）103年第3季（截至103年9月30日止）實際進用臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "103年第4季行政院及所屬各主管機關臨時人員人數.xls",
+   "period": "103年第4季",
+   "year": 103,
+   "quarter": 4,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/e9652bda-6755-4533-8c78-44e2aba26002.xls&nfix=&name=103%e5%b9%b4%e7%ac%ac4%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e5%90%84%e4%b8%bb%e7%ae%a1%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "13ed70ee8089a9e523acef84f6913d56207531d15e5ff3cb8d264b0ea6effc06",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 34733
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）103年第4季（截至103年12月31日止）實際進用臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "104年第1季行政院及所屬各主管機關臨時人員人數.xls",
+   "period": "104年第1季",
+   "year": 104,
+   "quarter": 1,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/eeabc5c4-1f99-466a-ab92-3a065663f65b.xls&nfix=&name=104%e5%b9%b4%e7%ac%ac1%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e5%90%84%e4%b8%bb%e7%ae%a1%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "c17c5f6e1ac22e342fc4ca298e36879f6775ef3a6ca8be01a3e27d2990e942c3",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 33627
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）104年第1季（截至104年3月31日止）實際進用臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整；又如依機關類型區分，本季行政機關臨時人員人數為5,110人（其中89人為公立社福機構進用之臨時人員）、公立學校臨時人員人數為4,639人、公立醫療機構臨時人員人數為23,878人。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "104年第2季行政院及所屬各主管機關臨時人員人數.xls",
+   "period": "104年第2季",
+   "year": 104,
+   "quarter": 2,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/adb65d5e-aaae-4cbc-abdd-185643f070fb.xls&nfix=&name=104%e5%b9%b4%e7%ac%ac2%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e5%90%84%e4%b8%bb%e7%ae%a1%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "0f3f6065ae2cb09e2220b101598da7fb3d4cf5d29f07a023f09b4611c9c6e98c",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 34264
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）104年第2季（截至104年6月30日止）實際進用臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整；又如依機關類型區分，本季行政機關臨時人員人數為5,200人（其中88人為公立社福機構進用之臨時人員）、公立學校臨時人員人數為4,822人、公立醫療機構臨時人員人數為24,242人。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "104年第3季行政院及所屬各主管機關臨時人員人數.xls",
+   "period": "104年第3季",
+   "year": 104,
+   "quarter": 3,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/4b5832af-2e00-452b-91bc-12d54cc3388e.xls&nfix=&name=104%e5%b9%b4%e7%ac%ac3%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e5%90%84%e4%b8%bb%e7%ae%a1%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "81108eedef597961e19f96f353539a8a460461769678fa560ddd42157d65ae20",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 34723
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）104年第3季（截至104年9月30日止）實際進用臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整；又如依機關類型區分，本季行政機關臨時人員人數為5,401人（其中88人為公立社福機構進用之臨時人員）、公立學校臨時人員人數為4,511人、公立醫療機構臨時人員人數為25,171人。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "104年第4季行政院及所屬各主管機關臨時人員人數.xls",
+   "period": "104年第4季",
+   "year": 104,
+   "quarter": 4,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/414c2116-de6f-4c50-8795-1e868329812f.xls&nfix=&name=104%e5%b9%b4%e7%ac%ac4%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e5%90%84%e4%b8%bb%e7%ae%a1%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "8ccd7fc4b2269e6c20bb046aa773918d88dd48747de95757f5e3162fd4cc2673",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 35067
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）104年第4季（截至104年12月31日止）實際進用臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整；又如依機關類型區分，本季行政機關臨時人員人數為4,908人（其中91人為公立社福機構進用之臨時人員）、公立學校臨時人員人數為4,4791人、公立醫療機構臨時人員人數為25,680人。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "105年第1季行政院及所屬各主管機關臨時人員人數.ods",
+   "period": "105年第1季",
+   "year": 105,
+   "quarter": 1,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/27beb8c7-91d2-4647-a848-bb9b1a420c83.ods&nfix=&name=105%e5%b9%b4%e7%ac%ac1%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e5%90%84%e4%b8%bb%e7%ae%a1%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8.ods",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "024e6d110f4d2b82c56c2004bc7c6e0111f047780969a5783b3615298a9f53b4",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 35162
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）105年第1季（截至105年3月31日止）實際進用臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整；又如依機關類型區分，本季行政機關臨時人員人數為4,975人（其中90人為公立社福機構進用之臨時人員）、公立學校臨時人員人數為4,417人、公立醫療機構臨時人員人數為25,770人。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "105年第2季行政院及所屬各主管機關臨時人員人數.ods",
+   "period": "105年第2季",
+   "year": 105,
+   "quarter": 2,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/90706dbb-4585-4c82-b941-1e248a25a83f.ods&nfix=&name=105%e5%b9%b4%e7%ac%ac2%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e5%90%84%e4%b8%bb%e7%ae%a1%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8.ods",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "19674ed902aef53e8c3cc2e870c5fd6a699892933031b38beaa3ba43b5ae9f3c",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 35650
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）105年第2季（截至105年6月30日止）實際進用臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整；又如依機關類型區分，本季行政機關臨時人員人數為5,118人（其中88人為公立社福機構進用之臨時人員）、公立學校臨時人員人數為4,511人、公立醫療機構臨時人員人數為26,021人。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "105年第3季行政院及所屬各主管機關臨時人員人數.ods",
+   "period": "105年第3季",
+   "year": 105,
+   "quarter": 3,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/cd516862-c65e-4ebf-8662-762528b15d20.ods&nfix=&name=105%e5%b9%b4%e7%ac%ac3%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e5%90%84%e4%b8%bb%e7%ae%a1%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8.ods",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "348899ef542bb9b2c2b0f9712b34807492b2a0a73df2a2451071c59b655517d7",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 36807
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）105年第3季（截至105年9月30日止）實際進用臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整；又如依機關類型區分，本季行政機關臨時人員人數為4,927人（其中86人為公立社福機構進用之臨時人員）、公立學校臨時人員人數為4,574人、公立醫療機構臨時人員人數為27,306人。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "105年第4季行政院及所屬各主管機關臨時人員人數.xls",
+   "period": "105年第4季",
+   "year": 105,
+   "quarter": 4,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/ab989295-a734-4c8c-8486-cf3a88261feb.xls&nfix=&name=105%e5%b9%b4%e7%ac%ac4%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e5%90%84%e4%b8%bb%e7%ae%a1%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "b379cd9d57febf6b96998c9c7bbaaba1198d5b11198902b14750dac0bae068f8",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 37197
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）105年第4季（截至105年12月31日止）實際進用臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整；又如依機關類型區分，本季行政機關臨時人員人數為4,858人（其中88人為公立社福機構進用之臨時人員）、公立學校臨時人員人數為4,544人、公立醫療機構臨時人員人數為27,795人。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "106年第1季行政院及所屬各主管機關臨時人員人數.xls",
+   "period": "106年第1季",
+   "year": 106,
+   "quarter": 1,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/5ac6d8fd-db87-405e-93d8-b4d7644f9fa4.xls&nfix=&name=106%e5%b9%b4%e7%ac%ac1%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e5%90%84%e4%b8%bb%e7%ae%a1%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "1a57570e648b56721572fd37e2eb2fe1e2359dd0e959c250033c1a82791ac5c3",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 36798
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）106年第1季（截至106年3月31日止）實際進用臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整；又如依機關類型區分，本季行政機關臨時人員人數為4,860人（其中87人為公立社福機構進用之臨時人員）、公立學校臨時人員人數為4,170人、公立醫療機構臨時人員人數為27,768人。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "106年第2季行政院及所屬各主管機關臨時人員人數.xls",
+   "period": "106年第2季",
+   "year": 106,
+   "quarter": 2,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/7a3990fe-9584-447c-afb5-888db00ea7a7.xls&nfix=&name=106%e5%b9%b4%e7%ac%ac2%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e5%90%84%e4%b8%bb%e7%ae%a1%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "2c3df5ec8c189bf557d3a7093ea2dab6ac85e7b61cac92dd2f88ce87bc8d77d8",
+   "agencies": 37,
+   "reported_total": {
+    "合計": 37356
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）106年第2季（截至106年6月30日止）實際進用臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整；又如依機關類型區分，本季行政機關臨時人員人數為5,086人（其中84人為公立社福機構進用之臨時人員）、公立學校臨時人員人數為4,237人、公立醫療機構臨時人員人數為28,033人。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "106年第3季行政院及所屬各主管機關臨時人員人數.xls",
+   "period": "106年第3季",
+   "year": 106,
+   "quarter": 3,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/9b15a5db-c3ac-4265-8f1b-1260de73352c.xls&nfix=&name=106%e5%b9%b4%e7%ac%ac3%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e5%90%84%e4%b8%bb%e7%ae%a1%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "7529f381931e32330b4009d93c6ed397c7a7488b302911e2460f92b847ca5e36",
+   "agencies": 36,
+   "reported_total": {
+    "行政機關": 4934,
+    "公立學校": 4596,
+    "公立醫療機構": 29236
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）106年第3季（截至106年9月30日止）實際進用臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整；又如依機關類型區分，本季行政機關臨時人員人數為4,934人（其中87人為公立社福機構進用之臨時人員）、公立學校臨時人員人數為4,596人、公立醫療機構臨時人員人數為29,236人。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "106年第4季行政院以外中央政府機關.xlsx",
+   "period": "106年第4季",
+   "year": 106,
+   "quarter": 4,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/62b6c518-43b7-4a08-864b-c0631f5f9383.xlsx&nfix=&name=106%e5%b9%b4%e7%ac%ac4%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "514b121c0fe3cc2b9165a31886b0a95baf589a263b8fa7e6cee24726d168bb30",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 4687
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "約用人員",
+   "file": "106年第4季行政院及所屬機關臨時人員人數統計表.xls",
+   "period": "106年第4季",
+   "year": 106,
+   "quarter": 4,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/45d2490f-9d47-48c3-8226-9ba24ab369d7.xls&nfix=&name=106%e5%b9%b4%e7%ac%ac4%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "297b4ff732a6e9f83173f93ca3a9478ad0c57edb49a9ccefb7a12b8353bf1de7",
+   "agencies": 36,
+   "reported_total": {
+    "行政機關": 5017,
+    "公立學校": 4796,
+    "公立醫療機構": 29793
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）106年第4季（截至106年12月31日止）實際進用臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整；又如依機關類型區分，本季行政機關臨時人員人數為5,017人（其中86人為公立社福機構進用之臨時人員）、公立學校臨時人員人數為4,796人、公立醫療機構臨時人員人數為29,793人。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "107年第1季行政院以外中央政府機關.xlsx",
+   "period": "107年第1季",
+   "year": 107,
+   "quarter": 1,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/57d9aab5-1166-44fe-a509-22fba34c82fe.xlsx&nfix=&name=107%e5%b9%b4%e7%ac%ac1%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "cc858b9565f1b6aa3766c09a35e37af82f76d8493f35bfb75db7567dcb2bec3c",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 4699
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "約用人員",
+   "file": "107年第1季行政院及所屬機關.xls",
+   "period": "107年第1季",
+   "year": 107,
+   "quarter": 1,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/1a891c6c-7c20-4f9b-999d-d0942f24e8dc.xls&nfix=&name=107%e5%b9%b4%e7%ac%ac1%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "c6f8cd3089cb72c2cf6301d6ae5c5ee7d346f6f9c4ed6d8842ae5c1b5e225eeb",
+   "agencies": 36,
+   "reported_total": {
+    "行政機關": 4945,
+    "公立學校": 3715,
+    "公立醫療機構": 29596
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）107年第1季（截至107年3月31日止）實際進用臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整；又如依機關類型區分，本季行政機關臨時人員人數為4,945人（其中87人為公立社福機構進用之臨時人員）、公立學校臨時人員人數為3,715人、公立醫療機構臨時人員人數為29,596人。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "107年第2季行政院以外中央政府機關臨時人員人數統計表.xlsx",
+   "period": "107年第2季",
+   "year": 107,
+   "quarter": 2,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/d1f95d8b-66b5-4047-9c34-7b6ef26feee8.xlsx&nfix=&name=107%e5%b9%b4%e7%ac%ac2%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "8a21301e17e8f7766e61b655ea2f982937f9b3928e7d81dbc23467c01557dd04",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 4757
+   },
+   "part_time_excluded": 163,
+   "note": "備註：本表係統計行政院以外中央機關實際進用「全日工時」之臨時人員人數，不含部分工時之臨時人員163人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "107年第2季行政院及所屬機關臨時人員人數統計表.xls",
+   "period": "107年第2季",
+   "year": 107,
+   "quarter": 2,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/9a26aa09-1ef2-47b6-9aee-ec313ba707d2.xls&nfix=&name=107%e5%b9%b4%e7%ac%ac2%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "1cfb717df5e51462dcecfc0d1fa37f6a2165104c77feb5c1ed382693df13b8fa",
+   "agencies": 37,
+   "reported_total": {
+    "行政機關": 5133,
+    "公立學校": 4200,
+    "公立醫療機構": 29209
+   },
+   "part_time_excluded": 1587,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）107年第2季（截至107年6月30日止）實際進用「全日工時」之臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整，不含部分工時之臨時人員1,587人；又本季公立社福機構進用臨時人員人數為91人。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "107年第3季行政院以外中央政府機關臨時人員人數統計表.xlsx",
+   "period": "107年第3季",
+   "year": 107,
+   "quarter": 3,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/f5b98615-ed51-40db-a723-80f7282c6a20.xlsx&nfix=&name=107%e5%b9%b4%e7%ac%ac3%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "41b213f73365db8c82d3b5320d3acae9046c0e3be58b2750aa06501a9ed22482",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 4879
+   },
+   "part_time_excluded": 115,
+   "note": "備註：本表係統計行政院以外中央機關實際進用「全日工時」之臨時人員人數，不含部分工時之臨時人員115人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "107年第3季行政院及所屬機關臨時人員人數統計表.xls",
+   "period": "107年第3季",
+   "year": 107,
+   "quarter": 3,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/2dd2b7a9-d7a1-4793-8151-77a30865ae5f.xls&nfix=&name=107%e5%b9%b4%e7%ac%ac3%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "8ebf406eb24f9f47e1210aaf18e3e225002d23820429d93cb05ca8d801dbe8f4",
+   "agencies": 37,
+   "reported_total": {
+    "行政機關": 5204,
+    "公立學校": 4671,
+    "公立醫療機構": 30204
+   },
+   "part_time_excluded": 2586,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）107年第3季（截至107年9月30日止）實際進用「全日工時」之臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整，不含部分工時之臨時人員2,586人；又本季公立社福機構進用臨時人員人數為88人。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "107年第4季行政院以外中央政府機關臨時人員人數統計表.xlsx",
+   "period": "107年第4季",
+   "year": 107,
+   "quarter": 4,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/bb024b5e-cd0a-48e4-8e9c-223b37786514.xlsx&nfix=&name=107%e5%b9%b4%e7%ac%ac4%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "f225f3a98a9960a7d367a35461f0b48de16e417899f6f7bac4cae0eafef08edc",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 4903
+   },
+   "part_time_excluded": 130,
+   "note": "備註：本表係統計行政院以外中央機關實際進用「全日工時」之臨時人員人數，不含部分工時之臨時人員130人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "107年第4季行政院及所屬機關臨時人員人數統計表.xls",
+   "period": "107年第4季",
+   "year": 107,
+   "quarter": 4,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/32e99a19-0d53-484e-baad-abaf61064dbb.xls&nfix=&name=107%e5%b9%b4%e7%ac%ac4%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "1b94a49ecd07779ae79a2a60f2495ac44f862291568c3c42602aa01cdbe88ff8",
+   "agencies": 37,
+   "reported_total": {
+    "行政機關": 5218,
+    "公立學校": 4599,
+    "公立醫療機構": 30586
+   },
+   "part_time_excluded": 3790,
+   "note": "1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）107年第4季（截至107年12月31日止）實際進用「全日工時」之臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整，不含部分工時之臨時人員3,790人。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "108年第1季行政院以外中央政府機關臨時人員人數統計表.xlsx",
+   "period": "108年第1季",
+   "year": 108,
+   "quarter": 1,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/23096e6d-da2d-45f0-ac2a-75b8404f5df2.xlsx&nfix=&name=108%e5%b9%b4%e7%ac%ac1%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "2a7b41e32f920fb2578e41f458834af59312f4435cd730c3e98fdaa74fe23b56",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 4897
+   },
+   "part_time_excluded": 59,
+   "note": "備註：本表係統計行政院以外中央機關實際進用「全日工時」之臨時人員人數，不含部分工時之臨時人員59人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "108年第1季行政院及所屬機關臨時人員人數統計表.xls",
+   "period": "108年第1季",
+   "year": 108,
+   "quarter": 1,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/04be648c-a555-4efb-b45b-69f1f96d5828.xls&nfix=&name=108%e5%b9%b4%e7%ac%ac1%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "642ca219b7708480ff7455be000b681c54ccd480f63e161d1456f8b4618375ef",
+   "agencies": 37,
+   "reported_total": {
+    "行政機關": 7633,
+    "公立學校": 4348,
+    "公立醫療機構": 30427
+   },
+   "part_time_excluded": 2292,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）108年第1季（截至108年3月31日止）實際進用「全日工時」之臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整，不含部分工時之臨時人員2,292人。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "108年第2季行政院以外中央政府機關臨時人員人數統計表.xlsx",
+   "period": "108年第2季",
+   "year": 108,
+   "quarter": 2,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/15bc0379-27a0-4a61-a270-2fe194d2c973.xlsx&nfix=&name=108%e5%b9%b4%e7%ac%ac2%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "b8174fcf16da0b388bdad73056da9ad1a1ecaa2aaedc8f7bf256b458c78632f9",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 4966
+   },
+   "part_time_excluded": 75,
+   "note": "備註：本表係統計行政院以外中央機關實際進用「全日工時」之臨時人員人數，不含部分工時之臨時人員75人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "108年第2季行政院及所屬機關臨時人員人數統計表.xls",
+   "period": "108年第2季",
+   "year": 108,
+   "quarter": 2,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/ec5b0188-6b53-487d-ab81-30a56266093e.xls&nfix=&name=108%e5%b9%b4%e7%ac%ac2%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "96ca96eb4d94f5ec810d7d3909931af98ad37b74dd7727544cf88471f649d430",
+   "agencies": 34,
+   "reported_total": {
+    "行政機關": 7915,
+    "公立學校": 4389,
+    "公立醫療機構": 30545
+   },
+   "part_time_excluded": 2690,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）108年第2季（截至108年6月30日止）實際進用「全日工時」之臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整，不含部分工時之臨時人員2,690人。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "108年第3季行政院以外中央政府機關臨時人員人數統計表.xlsx",
+   "period": "108年第3季",
+   "year": 108,
+   "quarter": 3,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/e6172f0a-4a37-48ff-9bf2-71f7558b60d2.xlsx&nfix=&name=108%e5%b9%b4%e7%ac%ac3%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "cfbe87bf80d3c2acd441de3d443fc2dda39ff6e2094732ab6b0a8c41bafaa36b",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 4849
+   },
+   "part_time_excluded": 140,
+   "note": "備註：本表係統計行政院以外中央機關實際進用「全日工時」之臨時人員人數，不含部分工時之臨時人員140人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "108年第3季行政院及所屬機關臨時人員人數統計表.xls",
+   "period": "108年第3季",
+   "year": 108,
+   "quarter": 3,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/087737a1-28e2-4c08-828e-1fe830f8069e.xls&nfix=&name=108%e5%b9%b4%e7%ac%ac3%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "14761e06801b8c2247ed89fc5be7f2a7a7a89d66f4bb3cefb50e3c2455611d6e",
+   "agencies": 34,
+   "reported_total": {
+    "行政機關": 8023,
+    "公立學校": 4690,
+    "公立醫療機構": 31934
+   },
+   "part_time_excluded": 2998,
+   "note": "備註： 1、本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」（以下簡稱臨時人員要點）規定，將各該機關（包含各機關及學校）108年第3季（截至108年9月30日止）實際進用「全日工時」之臨時人員人數填送行政院人事行政總處（以下簡稱本總處）彙整，不含部分工時之臨時人員2,998人。 2、依臨時人員要點之規定，各機關以臨時人員酬金科目進用臨時人員人數或用人經費不得超過該機關96年度實際進用之人數或實支數額，並請各機關將每季進用臨時人員情形填送本總處彙辦。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "108年第4季行政院以外中央政府機關臨時人員人數統計表.xlsx",
+   "period": "108年第4季",
+   "year": 108,
+   "quarter": 4,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/f96741d6-7ce1-4689-a7be-1db969d314a2.xlsx&nfix=&name=108%e5%b9%b4%e7%ac%ac4%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "39407620c945c04bf4daba61fca69e8af8b8ecabf4fc82a440de9cb578c283f8",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 4908
+   },
+   "part_time_excluded": 156,
+   "note": "備註：本表係統計行政院以外中央機關實際進用「全日工時」之臨時人員人數，不含部分工時之臨時人員156人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "108年第4季行政院及所屬機關臨時人員人數統計表.xls",
+   "period": "108年第4季",
+   "year": 108,
+   "quarter": 4,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/044f9d2e-4197-454c-b81d-103cc64f2b1b.xls&nfix=&name=108%e5%b9%b4%e7%ac%ac4%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "0f54a75574e43bf985cd62a9e5908c75f82f691e7055752dca3a0f57cda0788a",
+   "agencies": 34,
+   "reported_total": {
+    "行政機關": 7859,
+    "公立學校": 4333,
+    "公立醫療機構": 32829
+   },
+   "part_time_excluded": 3699,
+   "note": "備註： 本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」規定，將各該機關（包含各機關及學校）108年第4季（截至108年12月31日止）實際進用「全日工時」之臨時人員人數填送行政院人事行政總處彙整，不含部分工時之臨時人員3,699人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "109年第1季行政院以外中央政府機關臨時人員人數統計表.xlsx",
+   "period": "109年第1季",
+   "year": 109,
+   "quarter": 1,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/284dd964-5929-40d2-b815-8041a44a1bcc.xlsx&nfix=&name=109%e5%b9%b4%e7%ac%ac1%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "8bd9c034311538745687f78a98b9fdc9347b82471db258935accbf2a6346cb52",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 4923
+   },
+   "part_time_excluded": 107,
+   "note": "備註：本表係統計行政院以外中央機關實際進用「全日工時」之臨時人員人數，不含部分工時之臨時人員107人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "109年第1季行政院及所屬機關臨時人員人數統計表.xls",
+   "period": "109年第1季",
+   "year": 109,
+   "quarter": 1,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/61e6fa47-ed52-4b25-8c60-1e6a2f9fa27e.xls&nfix=&name=109%e5%b9%b4%e7%ac%ac1%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "9ffa260ce3c9255e0c56328eb474ba9d6a4cc340e0e950f3d088587580b186e3",
+   "agencies": 34,
+   "reported_total": {
+    "行政機關": 10110,
+    "公立學校": 4447,
+    "公立醫療機構": 32823
+   },
+   "part_time_excluded": 3197,
+   "note": "備註： 本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」規定，將各該機關（包含各機關及學校）109年第1季（截至109年3月31日止）實際進用「全日工時」之臨時人員人數填送行政院人事行政總處彙整，不含部分工時之臨時人員3,197人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "109年第2季行政院以外中央政府機關臨時人員人數統計表.xlsx",
+   "period": "109年第2季",
+   "year": 109,
+   "quarter": 2,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/25e12e09-41fd-49a7-a451-af4b5e21e7a0.xlsx&nfix=&name=109%e5%b9%b4%e7%ac%ac2%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "b6c214872de8a91fd300348670140a3dccc45084ef6282e22c64f18479f43a3c",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 5030
+   },
+   "part_time_excluded": 106,
+   "note": "備註：本表係統計行政院以外中央機關實際進用「全日工時」之臨時人員人數，不含部分工時之臨時人員106人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "109年第2季行政院及所屬機關臨時人員人數統計表.xls",
+   "period": "109年第2季",
+   "year": 109,
+   "quarter": 2,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/635b0927-6869-4ab1-8f54-2e3a08a62d01.xls&nfix=&name=109%e5%b9%b4%e7%ac%ac2%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "9740c4d0c9850199f109fcd28fe479bdaf837e5a57a6e52c530bc8c343b721a2",
+   "agencies": 34,
+   "reported_total": {
+    "行政機關": 10772,
+    "公立學校": 4754,
+    "公立醫療機構": 32838
+   },
+   "part_time_excluded": 4039,
+   "note": "備註： 本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」規定，將各該機關（包含各機關及學校）109年第2季（截至109年6月30日止）實際進用「全日工時」之臨時人員人數填送行政院人事行政總處彙整，不含部分工時之臨時人員4,039人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "109年第3季-行政院以外中央政府機關臨時人員人數統計表.xlsx",
+   "period": "109年第3季",
+   "year": 109,
+   "quarter": 3,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/7d9d24f7-7f1e-4546-a796-4341ff1e0345.xlsx&nfix=&name=109%e5%b9%b4%e7%ac%ac3%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "99bb59dfbcf03e1d42f2025a6ee2edfa7a397f55be2f2736b6699e52bc1f644c",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 5103
+   },
+   "part_time_excluded": 85,
+   "note": "備註：本表係統計行政院以外中央機關實際進用「全日工時」之臨時人員人數，不含部分工時之臨時人員85人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "109年第3季-行政院及所屬機關臨時人員人數統計表.xls",
+   "period": "109年第3季",
+   "year": 109,
+   "quarter": 3,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/04710b32-c308-4d57-8cee-66c2e32594cf.xls&nfix=&name=109%e5%b9%b4%e7%ac%ac3%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "ecc249bb79e06233598f71edb418fcc54c94024d94cb88114638b8bb73d26f5b",
+   "agencies": 34,
+   "reported_total": {
+    "行政機關": 10103,
+    "公立學校": 5049,
+    "公立醫療機構": 34162
+   },
+   "part_time_excluded": 4061,
+   "note": "備註： 本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」規定，將各該機關（包含各機關及學校）109年第3季（截至109年9月30日止）實際進用「全日工時」之臨時人員人數填送行政院人事行政總處彙整，不含部分工時之臨時人員4,061人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "109年第4季-行政院以外中央政府機關臨時人員人數統計表.xlsx",
+   "period": "109年第4季",
+   "year": 109,
+   "quarter": 4,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/cbf52cb9-04d1-41a1-b576-46026b1f078d.xlsx&nfix=&name=109%e5%b9%b4%e7%ac%ac4%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "ea3203c2b1df11b38348e85128dddb1b0854feecdcad43d74441f88cb6c7fb3b",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 5082
+   },
+   "part_time_excluded": 101,
+   "note": "備註：本表係統計行政院以外中央機關實際進用「全日工時」之臨時人員人數，不含部分工時之臨時人員101人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "109年第4季-行政院及所屬機關臨時人員人數統計表.xls",
+   "period": "109年第4季",
+   "year": 109,
+   "quarter": 4,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/0b4eb74e-3cf2-4e55-83c2-96b2d3962e0e.xls&nfix=&name=109%e5%b9%b4%e7%ac%ac4%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "e0cc0c25f59cc054876e1323a5887938691eb6ec978e617f3cb5a8c357a0401e",
+   "agencies": 34,
+   "reported_total": {
+    "行政機關": 9955,
+    "公立學校": 5099,
+    "公立醫療機構": 34870
+   },
+   "part_time_excluded": 5095,
+   "note": "備註： 本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」規定，將各該機關（包含各機關及學校）109年第4季（截至109年12月31日止）實際進用「全日工時」之臨時人員人數填送行政院人事行政總處彙整，不含部分工時之臨時人員5,095人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "110年第1季行政院以外中央政府機關臨時人員人數統計表.xlsx",
+   "period": "110年第1季",
+   "year": 110,
+   "quarter": 1,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/1b59adf8-1caa-4982-bc52-fb2a559664d3.xlsx&nfix=&name=110%e5%b9%b4%e7%ac%ac1%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "0b23605ddc882f29739c6e54f64a083aaec489bb774e110e75663e7bc52faa73",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 4933
+   },
+   "part_time_excluded": 100,
+   "note": "備註：本表統計行政院以外中央機關實際進用「全日工時」之臨時人員人數，不含部分工時之臨時人員100人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "110年第1季行政院及所屬機關臨時人員人數統計表.xls",
+   "period": "110年第1季",
+   "year": 110,
+   "quarter": 1,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/3dc2b06e-997a-45a3-8a55-5868715e7d09.xls&nfix=&name=110%e5%b9%b4%e7%ac%ac1%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xls",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "2147cef96244d5b451bb05ed6038e930316a6908308455bb20534aedceb16e45",
+   "agencies": 34,
+   "reported_total": {
+    "行政機關": 10168,
+    "公立學校": 4832,
+    "公立醫療機構": 34595
+   },
+   "part_time_excluded": 3380,
+   "note": "備註： 本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」規定，將各該機關（包含各機關及學校）110年第1季（截至110年3月31日止）實際進用「全日工時」之臨時人員人數填送行政院人事行政總處彙整，不含部分工時之臨時人員3,380人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "110年第2季行政院以外中央政府機關臨時人員人數統計表.xlsx",
+   "period": "110年第2季",
+   "year": 110,
+   "quarter": 2,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/0adb952e-6779-4cde-a2e5-9886138ece42.xlsx&nfix=&name=110%e5%b9%b4%e7%ac%ac2%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "dbbfc4bd75885567452f93fb1b0eb3eee139c5bcac27bc230d79a9121bf0a4af",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 4928
+   },
+   "part_time_excluded": 92,
+   "note": "備註：本表統計行政院以外中央機關實際進用「全日工時」之臨時人員人數，不含部分工時之臨時人員92人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "110年第2季行政院及所屬機關臨時人員人數統計表.xlsx",
+   "period": "110年第2季",
+   "year": 110,
+   "quarter": 2,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/26234489-940f-4594-9e45-2f35bab3d136.xlsx&nfix=&name=110%e5%b9%b4%e7%ac%ac2%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "2210a3b6254e7720cb1d1a81824b7becfa363e9a513fed849d17a59597f69a53",
+   "agencies": 34,
+   "reported_total": {
+    "行政機關": 10407,
+    "公立學校": 4976,
+    "公立醫療機構": 34545
+   },
+   "part_time_excluded": 3537,
+   "note": "備註： 本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」規定，將各該機關（包含各機關及學校）110年第2季（截至110年6月30日止）實際進用「全日工時」之臨時人員人數填送行政院人事行政總處彙整，不含部分工時之臨時人員3,537人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "110年第3季行政院以外中央機關臨時人員人數統計表.xlsx",
+   "period": "110年第3季",
+   "year": 110,
+   "quarter": 3,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202111/7fcef2ae-4520-4a36-9bfa-54924d002cb6.xlsx&nfix=&name=110%e5%b9%b4%e7%ac%ac3%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "d265581d9007fd06ea1c9ebdd4cd83f53350265f66af992e7c4ed2cdfe02bb3b",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 4776
+   },
+   "part_time_excluded": 75,
+   "note": "備註：本表統計行政院以外中央機關實際進用「全日工時」之臨時人員人數，不含部分工時之臨時人員75人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "110年第3季行政院及所屬機關臨時人員人數統計表.xlsx",
+   "period": "110年第3季",
+   "year": 110,
+   "quarter": 3,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202111/c43f87ba-9fe2-4d48-91e4-80812fc9682f.xlsx&nfix=&name=110%e5%b9%b4%e7%ac%ac3%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "0b735563d74873069548a50bddf3b689bf1e4302e6ea25abb91ffd728f3244ea",
+   "agencies": 34,
+   "reported_total": {
+    "行政機關": 10202,
+    "公立學校": 5208,
+    "公立醫療機構": 35523
+   },
+   "part_time_excluded": 3363,
+   "note": "備註： 本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」規定，將各該機關（包含各機關及學校）110年第3季（截至110年9月30日止）實際進用「全日工時」之臨時人員人數填送行政院人事行政總處彙整，不含部分工時之臨時人員3,363人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "110年第4季-行政院以外中央機關臨時人員人數統計表.xlsx",
+   "period": "110年第4季",
+   "year": 110,
+   "quarter": 4,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202202/4e81795d-a7b2-4150-b68f-4927d6377e90.xlsx&nfix=&name=110%e5%b9%b4%e7%ac%ac4%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "3aac42a202dc28893326500d524db364214f347c5a2bf1deb4834c67a333e913",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 4804
+   },
+   "part_time_excluded": 75,
+   "note": "備註：本表統計行政院以外中央機關實際進用「全日工時」之臨時人員人數，不含部分工時之臨時人員75人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "110年第4季-行政院及所屬機關臨時人員人數統計表.xlsx",
+   "period": "110年第4季",
+   "year": 110,
+   "quarter": 4,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202202/7bb7d7f3-a8b1-4b76-b2c9-78ca0ffc4709.xlsx&nfix=&name=110%e5%b9%b4%e7%ac%ac4%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "dcf06819200ce0001796782819a3054c1e45ebd2dd47a29e4f0a872554487940",
+   "agencies": 34,
+   "reported_total": {
+    "行政機關": 10204,
+    "公立學校": 5416,
+    "公立醫療機構": 35988
+   },
+   "part_time_excluded": 4986,
+   "note": "備註： 本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」規定，將各該機關（包含各機關及學校）110年第4季（截至110年12月31日止）實際進用「全日工時」之臨時人員人數填送行政院人事行政總處彙整，不含部分工時之臨時人員4,986人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "111年第1季行政院以外中央機關臨時人員人數統計表.xlsx",
+   "period": "111年第1季",
+   "year": 111,
+   "quarter": 1,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202205/2f8e4eff-213c-4807-bc6d-12278de23440.xlsx&nfix=&name=111%e5%b9%b4%e7%ac%ac1%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "9e7f7799a8865adffe8deffc621863f19f026e8a0bc6cf2d78185fe1f6e23a75",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 4676
+   },
+   "part_time_excluded": 64,
+   "note": "備註：本表統計行政院以外中央機關實際進用「全日工時」之臨時人員人數，不含部分工時之臨時人員64人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "111年第1季行政院及所屬機關臨時人員人數統計表.xlsx",
+   "period": "111年第1季",
+   "year": 111,
+   "quarter": 1,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202205/b024e739-4225-4f65-a031-42e060f4b1b8.xlsx&nfix=&name=111%e5%b9%b4%e7%ac%ac1%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "9426b46a9f51cb83d42e17d88af1290fd49e213b223639390e82b58a294f93fb",
+   "agencies": 34,
+   "reported_total": {
+    "行政機關": 10790,
+    "公立學校": 5262,
+    "公立醫療機構": 35927
+   },
+   "part_time_excluded": 3658,
+   "note": "備註： 本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」規定，將各該機關（包含各機關及學校）111年第1季（截至111年3月31日止）實際進用「全日工時」之臨時人員人數填送行政院人事行政總處彙整，不含部分工時之臨時人員3,658人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "111年第2季行政院以外中央機關臨時人員人數統計表.xlsx",
+   "period": "111年第2季",
+   "year": 111,
+   "quarter": 2,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202208/aa49f299-b898-4be0-a93c-c2f68428cb60.xlsx&nfix=&name=111%e5%b9%b4%e7%ac%ac2%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "616883d7fd10c0790e4b93effc86241e356cbe056a813d3e4f917222cb20b897",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 4683
+   },
+   "part_time_excluded": 51,
+   "note": "備註：本表統計行政院以外中央機關實際進用「全日工時」之臨時人員人數，不含部分工時之臨時人員51人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "111年第2季行政院及所屬機關臨時人員人數統計表.xlsx",
+   "period": "111年第2季",
+   "year": 111,
+   "quarter": 2,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202208/d39cadca-74e1-446c-8ad5-be00ddf0d188.xlsx&nfix=&name=111%e5%b9%b4%e7%ac%ac2%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "edb406045be30caa2417c4ddab7afd5759023450043aa1dd2bcd6d18969c89f9",
+   "agencies": 33,
+   "reported_total": {
+    "行政機關": 11174,
+    "公立學校": 5421,
+    "公立醫療機構": 36138
+   },
+   "part_time_excluded": 4146,
+   "note": "備註： 本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」規定，將各該機關（包含各機關及學校）111年第2季（截至111年6月30日止）實際進用「全日工時」之臨時人員人數填送行政院人事行政總處彙整，不含部分工時之臨時人員4,146人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "111年第3季行政院以外中央機關臨時人員人數統計表.xlsx",
+   "period": "111年第3季",
+   "year": 111,
+   "quarter": 3,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202211/c35fd418-3788-40ad-9b99-ab47cd38decb.xlsx&nfix=&name=111%e5%b9%b4%e7%ac%ac3%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "c69f669bf41b8b09d70defbd8239603962a22bb303de012045a2d24d1aaba26f",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 4571
+   },
+   "part_time_excluded": 44,
+   "note": "備註：本表統計行政院以外中央機關實際進用「全日工時」之臨時人員人數，不含部分工時之臨時人員44人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "111年第3季行政院及所屬機關臨時人員人數統計表.xlsx",
+   "period": "111年第3季",
+   "year": 111,
+   "quarter": 3,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202211/7b77834e-752e-4f2e-9943-becb000d2f21.xlsx&nfix=&name=111%e5%b9%b4%e7%ac%ac3%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "a22f7f219f33a8c088d6aaecc334db28bffe1d7c166582fe0d0a1e6677079776",
+   "agencies": 34,
+   "reported_total": {
+    "行政機關": 10902,
+    "公立學校": 5476,
+    "公立醫療機構": 37182
+   },
+   "part_time_excluded": 3894,
+   "note": "備註： 本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」規定，將各該機關（包含各機關及學校）111年第3季（截至111年9月30日止）實際進用「全日工時」之臨時人員人數填送行政院人事行政總處彙整，不含部分工時之臨時人員3,894人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "111年第4季行政院以外中央機關臨時人員人數統計表.xlsx",
+   "period": "111年第4季",
+   "year": 111,
+   "quarter": 4,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202303/126a08f6-6b1b-4f3b-a8aa-b99d5e5618db.xlsx&nfix=&name=111%e5%b9%b4%e7%ac%ac4%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "e82ba4231cb106d591f4d1db29552c0beab955d6e5be3686913d556f285615e8",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 4596
+   },
+   "part_time_excluded": 51,
+   "note": "備註：本表統計行政院以外中央機關實際進用「全日工時」之臨時人員人數，不含部分工時之臨時人員51人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "111年第4季行政院及所屬機關臨時人員人數統計表.xlsx",
+   "period": "111年第4季",
+   "year": 111,
+   "quarter": 4,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202303/c95b5ea6-7205-40ab-bf8f-7843b1298b2e.xlsx&nfix=&name=111%e5%b9%b4%e7%ac%ac4%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "cf07aceddf026f86450e55610a03aca00374c98b15b399501fc531d60f50b26e",
+   "agencies": 34,
+   "reported_total": {
+    "行政機關": 10808,
+    "公立學校": 5549,
+    "公立醫療機構": 37760
+   },
+   "part_time_excluded": 4782,
+   "note": "備註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關進用臨時人員後，公布於本總處全球資訊網。 2.本表統計人數為行政院及所屬機關、學校依「行政院及所屬各機關學校臨時人員進用及運用要點」規定，於111年第4季（截至111年12月31日止）實際進用「全日工時」之臨時人員（不含部分工時之臨時人員4,782人），占行政院及所屬機關(構)整體人力（含各類預算員額數及多元人力人數）約12.4%，又表內人數在本機關服務年資未滿5年者計34,229人（63.2%）、5年以上者計19,888人（36.8%）。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "112年第1季行政院以外中央機關臨時人員人數統計表.xlsx",
+   "period": "112年第1季",
+   "year": 112,
+   "quarter": 1,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202305/fa12a722-66e2-4c47-a6c0-dba207e39a89.xlsx&nfix=&name=112%e5%b9%b4%e7%ac%ac1%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "b8769fdecd128266f2210010e0ef0077236f696d673842d3394e6d2ef227addf",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 4529
+   },
+   "part_time_excluded": 61,
+   "note": "備註：本表統計行政院以外中央機關實際進用「全日工時」之臨時人員人數，不含部分工時之臨時人員61人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "112年第1季行政院及所屬機關臨時人員人數統計表.xlsx",
+   "period": "112年第1季",
+   "year": 112,
+   "quarter": 1,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202305/69807e1d-c5d5-4cfb-bbf9-65686306e798.xlsx&nfix=&name=112%e5%b9%b4%e7%ac%ac1%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "2198a03844a56e4f06f7ec4539f8374a311bb76f95f9a2cfc1c3e9ba34d9232f",
+   "agencies": 34,
+   "reported_total": {
+    "行政機關": 10778,
+    "公立學校": 5155,
+    "公立醫療機構": 37441
+   },
+   "part_time_excluded": 3385,
+   "note": "備註： 本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」規定，將各該機關（包含各機關及學校）112年第1季（截至112年3月31日止）實際進用「全日工時」之臨時人員人數填送行政院人事行政總處彙整，不含部分工時之臨時人員3,385人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "112年第2季行政院以外中央機關臨時人員人數統計表.xlsx",
+   "period": "112年第2季",
+   "year": 112,
+   "quarter": 2,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202307/089c768f-a432-45f0-a407-31f118b95aa7.xlsx&nfix=&name=112%e5%b9%b4%e7%ac%ac2%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "32e6bef2575357a8486c764409bf00ebbc489787d180280e9354dd502f491eb4",
+   "agencies": 13,
+   "reported_total": {
+    "合計": 4576
+   },
+   "part_time_excluded": 59,
+   "note": "備註：本表統計行政院以外中央機關實際進用「全日工時」之臨時人員人數，不含部分工時之臨時人員59人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "112年第2季行政院及所屬機關臨時人員人數統計表.xlsx",
+   "period": "112年第2季",
+   "year": 112,
+   "quarter": 2,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202307/3e85631c-7852-4a17-b031-c08f2610a731.xlsx&nfix=&name=112%e5%b9%b4%e7%ac%ac2%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "84650ca6e325da5a23a51a90527bc6b103479aadc587712a643490f72b414aae",
+   "agencies": 34,
+   "reported_total": {
+    "行政機關": 11037,
+    "公立學校": 5307,
+    "公立醫療機構": 37707
+   },
+   "part_time_excluded": 3669,
+   "note": "備註： 本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」規定，將各該機關（包含各機關及學校）112年第2季（截至112年6月30日止）實際進用「全日工時」之臨時人員人數填送行政院人事行政總處彙整，不含部分工時之臨時人員3,669人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "112年第3季行政院以外中央機關臨時人員人數統計表.xlsx",
+   "period": "112年第3季",
+   "year": 112,
+   "quarter": 3,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202311/fef3bee9-8c4c-4980-900b-e5fb3a48933a.xlsx&nfix=&name=112%e5%b9%b4%e7%ac%ac3%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "126a0c794e787a8db6274201e2a777eab7fc56581d5621f512096e15e321ac0e",
+   "agencies": 13,
+   "reported_total": {
+    "合計": 4479
+   },
+   "part_time_excluded": 87,
+   "note": "備註：本表統計行政院以外中央機關實際進用「全日工時」之臨時人員人數，不含部分工時之臨時人員87人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "112年第3季行政院及所屬機關臨時人員人數統計表.xlsx",
+   "period": "112年第3季",
+   "year": 112,
+   "quarter": 3,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202311/f372dec6-062d-4b3e-9b66-54e84620f05e.xlsx&nfix=&name=112%e5%b9%b4%e7%ac%ac3%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "ad5e83cce9732080a1f9e5aa1cd82d8019b02e1a613765a73b0f6a48cb98e3de",
+   "agencies": 34,
+   "reported_total": {
+    "行政機關": 10862,
+    "公立學校": 5656,
+    "公立醫療機構": 38599
+   },
+   "part_time_excluded": 3149,
+   "note": "備註： 本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」規定，將各該機關（包含各機關及學校）112年第3季（截至112年9月30日止）實際進用「全日工時」之臨時人員人數填送行政院人事行政總處彙整，不含部分工時之臨時人員3,149人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "112年第4季行政院以外中央機關臨時人員人數統計表.xlsx",
+   "period": "112年第4季",
+   "year": 112,
+   "quarter": 4,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202402/a94716d9-bb4b-494b-8cd4-d4e0a6b0b3a1.xlsx&nfix=&name=112%e5%b9%b4%e7%ac%ac4%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "8a797943b213b1971aa2dac040aaf15f6d4bd6dfe1bfa1b0e83cb3a18e679d6e",
+   "agencies": 13,
+   "reported_total": {
+    "合計": 4485
+   },
+   "part_time_excluded": 90,
+   "note": "備註：本表統計行政院以外中央機關實際進用「全日工時」之臨時人員人數，不含部分工時之臨時人員90人。"
+  },
+  {
+   "kind": "約用人員",
+   "file": "112年第4季行政院及所屬機關臨時人員人數統計表.xlsx",
+   "period": "112年第4季",
+   "year": 112,
+   "quarter": 4,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202402/e65dde65-f1b6-4bb1-9ba8-f4093adacb7c.xlsx&nfix=&name=112%e5%b9%b4%e7%ac%ac4%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c%e8%87%a8%e6%99%82%e4%ba%ba%e5%93%a1%e4%ba%ba%e6%95%b8%e7%b5%b1%e8%a8%88%e8%a1%a8.xlsx.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10625",
+   "sha256": "47037a18dc80f0fb07c19c09ffa171b085d7486b09ff3d299a50e0a1d8d9a0b9",
+   "agencies": 35,
+   "reported_total": {
+    "行政機關": 11058,
+    "公立學校": 5882,
+    "公立醫療機構": 38902
+   },
+   "part_time_excluded": 3724,
+   "note": "備註： 本表統計人數，係行政院所屬各主管機關依「行政院及所屬各機關學校臨時人員進用及運用要點」規定，將各該機關（包含各機關及學校）112年第4季（截至112年12月31日止）實際進用「全日工時」之臨時人員人數填送行政院人事行政總處彙整，不含部分工時之臨時人員3,724人，占行政院及所屬機關(構)整體人力（含各類預算員額數及多元人力人數）約12.8%，又表內人數在本機關服務年資未滿5年者計33,894人（60.7%）、5年以上者計21,948人（39.3%）。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "100年.xlsx",
+   "period": "100年",
+   "year": 100,
+   "quarter": 0,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/5eccced0-2168-4304-9cfa-698f9477c84c.xlsx&nfix=&name=100%e5%b9%b4.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "8c35ea05360ccb5e1f80898baf13cc04c4fd196445b52e4eebc97d4f40e7b537",
+   "agencies": 41,
+   "reported_total": {
+    "合計": 35680
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院審查101年度中央政府總預算案所做附帶決議辦理，請各機關確實查填運用勞務承攬人數及經費，由本總處彙整後公佈於全球資訊網。 2.本表調查對象包含行政院所屬各機關、事業機構及學校所運用之勞務承攬；又勞務承攬所運用之人數計算基準日為100年12月31日之實際運用人數。 3.有關勞務承攬之定義，依民法第490條規定：「稱承攬者，謂當事人約定，一方為他方完成一定之工作，他方俟工作完成，給付報酬之契約。約定由承攬人供給材料者，其材料之價額，推定為報酬之一部。」，並由機關就現行勞務採購案件予以認定。又如屬勞動派遣案件性質，非屬本次調查範圍，不得列入計算。 4.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此，將調查範圍界定勞務採購（屬承攬者），在100年度之工作日均辦理是項業務者（按：至部分工時之業務因無法估算確切人力，爰均予以排除計算），相關經費包含契約總價金（按：多數機關均無法將用人費用切割）或用人費用（部分機關僅統計該項承攬業務之用人費用）等。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "101年.xlsx",
+   "period": "101年",
+   "year": 101,
+   "quarter": 0,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/1dc82ed6-3ec0-4b3b-930f-e153b6302f38.xlsx&nfix=&name=101%e5%b9%b4.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "cf67590906eb387210f5532aa7c046b185bff5fa3ca1ee2774dca5bb4ba36de1",
+   "agencies": 38,
+   "reported_total": {
+    "合計": 34638
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院審查101年度中央政府總預算案所作附帶決議及102年3月14日第8屆3會期第4次會議決議辦理，請各機關確實查填運用勞務承攬情形，由本總處彙整後公布於全球資訊網。 2.本表調查對象包含行政院所屬各機關、事業機構及學校所運用之勞務承攬；又勞務承攬所運用之人數計算基準日為101年12月31日止之實際運用人數。 3.因勞務承攬係由廠商自行雇用及管理，機關不得介入廠商用人權，人數估算不易，因此將調查範圍界定勞務採購(屬承攬者)係指在101年度之工作日均於機關場所辦理是項業務者(按：至部分工時及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除)"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "102年第1季.xlsx",
+   "period": "102年第1季",
+   "year": 102,
+   "quarter": 1,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/2580396c-715e-4335-b04e-d3e494079e87.xlsx&nfix=&name=102%e5%b9%b4%e7%ac%ac1%e5%ad%a3.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "63b130e2cfc0b43fcaf24d64951d51c0f213e40c05967af601272223d7bde00d",
+   "agencies": 38,
+   "reported_total": {
+    "合計": 34530
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院審查101年度中央政府總預算案所作附帶決議及102年3月14日第8屆3會期第4次會議決議辦理，請各機關確實查填運用勞務承攬情形，由本總處彙整後公布於全球資訊網。 2.本表調查對象包含行政院所屬各機關、事業機構及學校所運用之勞務承攬；又勞務承攬所運用之人數計算基準日為102年3月31日止之實際運用人數。 3.因勞務承攬係由廠商自行雇用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為102年度1至3月之工作日均於機關場所辦理是項業務者(按：至部分工時及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "102年第2季.xlsx",
+   "period": "102年第2季",
+   "year": 102,
+   "quarter": 2,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/3ecd6edd-095a-432c-b833-5995e0fd5f5a.xlsx&nfix=&name=102%e5%b9%b4%e7%ac%ac2%e5%ad%a3.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "515f56a05fbb9ecea06e244bab801d20b720b50b37d5d68a3763315437a1f9c1",
+   "agencies": 38,
+   "reported_total": {
+    "合計": 34204
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校102年第2季（102年4月1日至102年6月30日止）實際運用之勞務承攬人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "102年第3季.xlsx",
+   "period": "102年第3季",
+   "year": 102,
+   "quarter": 3,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/4dc7fa2d-74a4-4ec1-84cc-435b2492cf2b.xlsx&nfix=&name=102%e5%b9%b4%e7%ac%ac3%e5%ad%a3.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "b1bdb2928b5b6a99bdd834dda0457dec24be3be0aae374332e5186da66f7c279",
+   "agencies": 38,
+   "reported_total": {
+    "合計": 34310
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校102年第3季（102年7月1日至102年9月30日止）實際運用之勞務承攬人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "102年第4季.xlsx",
+   "period": "102年第4季",
+   "year": 102,
+   "quarter": 4,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/744d412d-b768-4f52-9186-e36264824992.xlsx&nfix=&name=102%e5%b9%b4%e7%ac%ac4%e5%ad%a3.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "2d542dbc2b76081ce37c19117a56161c31c8af30014db9080b4f0acc51d0483e",
+   "agencies": 38,
+   "reported_total": {
+    "合計": 34360
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校102年第4季（102年10月1日至102年12月31日止）實際運用之勞務承攬人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。 4.配合行政院組織調整，上開表列原行政院研究發展考核委員會及原行政院經濟建設委員會於103年1月22日整併為國家發展委員會，原行政院勞工委員會於103年2月17日改制為勞動部。惟以本次係統計至102年12月31日止，爰仍以原機關名稱及人數計列。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "103年第1季.xlsx",
+   "period": "103年第1季",
+   "year": 103,
+   "quarter": 1,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/077acb3b-1016-41fb-84bf-60f66463d1a9.xlsx&nfix=&name=103%e5%b9%b4%e7%ac%ac1%e5%ad%a3.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "c566371921e23bc9f2ed5efba6f791889955268e095e177f754ec83b7c05ab1b",
+   "agencies": 37,
+   "reported_total": {
+    "合計": 33801.4
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校103年第1季（103年1月1日至103年3月31日止）實際運用之勞務承攬人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "103年第2季.xlsx",
+   "period": "103年第2季",
+   "year": 103,
+   "quarter": 2,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/288e3656-e40a-4ea9-88a0-a627eb073322.xlsx&nfix=&name=103%e5%b9%b4%e7%ac%ac2%e5%ad%a3.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "5e9aca235dc30b7f48a9801a7f97e5f6d5ba485d530073fce71e78e3aea977de",
+   "agencies": 37,
+   "reported_total": {
+    "合計": 33750
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校103年第2季（103年4月1日至103年6月30日止）實際運用之勞務承攬人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "103年第3季.xlsx",
+   "period": "103年第3季",
+   "year": 103,
+   "quarter": 3,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/42f86966-446f-4e4f-9528-4e02e49c0156.xlsx&nfix=&name=103%e5%b9%b4%e7%ac%ac3%e5%ad%a3.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "ae516af06b952dc527e8f96fcb25bd0fcd36d5da966fad59893131f7bc54f81e",
+   "agencies": 37,
+   "reported_total": {
+    "合計": 34413
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校103年第3季（103年7月1日至103年9月30日止）實際運用之勞務承攬人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "103年第4季.xlsx",
+   "period": "103年第4季",
+   "year": 103,
+   "quarter": 4,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/9c2e4c14-af76-4843-ab53-ff4fa03eeeaf.xlsx&nfix=&name=103%e5%b9%b4%e7%ac%ac4%e5%ad%a3.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "5a04ee6679c76e994c7412d3299e08932e9807804e0253c55454287781f81ac1",
+   "agencies": 37,
+   "reported_total": {
+    "合計": 34491
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校103年第4季（103年10月1日至103年12月31日止）實際運用之勞務承攬人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "104年第1季.xlsx",
+   "period": "104年第1季",
+   "year": 104,
+   "quarter": 1,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/ccc333e5-225e-4dc1-ae50-f290127e544f.xlsx&nfix=&name=104%e5%b9%b4%e7%ac%ac1%e5%ad%a3.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "5bb63beb1680c25606213d23155d6a388072aafe493d6a4d598727440fad50aa",
+   "agencies": 37,
+   "reported_total": {
+    "合計": 35388
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校104年第1季（104年1月1日至104年3月31日止）實際運用之勞務承攬人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "104年第2季.xlsx",
+   "period": "104年第2季",
+   "year": 104,
+   "quarter": 2,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/c9f19573-ab5e-4f06-83ca-3c30d5287a85.xlsx&nfix=&name=104%e5%b9%b4%e7%ac%ac2%e5%ad%a3.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "a791e8e729ec18080ab38abb6b647e244161d4cbaec77af40330036c44bb989d",
+   "agencies": 37,
+   "reported_total": {
+    "合計": 35651
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校104年第2季（104年4月1日至104年6月30日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "104年第3季.xlsx",
+   "period": "104年第3季",
+   "year": 104,
+   "quarter": 3,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/10d5e426-c075-41d9-aec5-042a75603c4c.xlsx&nfix=&name=104%e5%b9%b4%e7%ac%ac3%e5%ad%a3.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "ddddf747a9d970c021b6869c3e4dd42db40def73b1a41e18b6b3af50b22c95b6",
+   "agencies": 37,
+   "reported_total": {
+    "合計": 36745
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校104年第3季（104年7月1日至104年9月30日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "104年第4季.xlsx",
+   "period": "104年第4季",
+   "year": 104,
+   "quarter": 4,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/cf84cc19-b4f5-4255-b627-745655e90f69.xlsx&nfix=&name=104%e5%b9%b4%e7%ac%ac4%e5%ad%a3.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "78a3567fa25b7ab23a1d6a1d7ee1cb5b5f9a4ed6988ddebc25ff4966a9edde38",
+   "agencies": 37,
+   "reported_total": {
+    "合計": 36800
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校104年第4季（104年10月1日至104年12月31日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "105年度第4季.xlsx",
+   "period": "105年第4季",
+   "year": 105,
+   "quarter": 4,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/ed3072fa-9db2-4987-9f22-2e05d5f55de5.xlsx&nfix=&name=105%e5%b9%b4%e5%ba%a6%e7%ac%ac4%e5%ad%a3.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "0045d00e55032098264db49785ce2ab581a97e592a5b61e65e9879a408aa1eb9",
+   "agencies": 37,
+   "reported_total": {
+    "合計": 38674
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校105年第4季（105年10月1日至105年12月31日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "105年第1季.ods",
+   "period": "105年第1季",
+   "year": 105,
+   "quarter": 1,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/fcb35f39-2d76-4f3b-8f9b-b8c09c1549a0.ods&nfix=&name=105%e5%b9%b4%e7%ac%ac1%e5%ad%a3.ods",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "0f72e56b0929c5d06ced99bb3084601985ff259a5c30b5cae37cbdd2f8daa76b",
+   "agencies": 37,
+   "reported_total": {
+    "合計": 37719
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校105年第1季（105年1月1日至105年3月31日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "105年第2季.ods",
+   "period": "105年第2季",
+   "year": 105,
+   "quarter": 2,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/f2b182e3-1454-4882-80d2-86cbf771ea7d.ods&nfix=&name=105%e5%b9%b4%e7%ac%ac2%e5%ad%a3.ods",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "1ab1ddebf09725b3c3dbe2b8283d6239d06ea4b673db4a3f54be1852c6253c2b",
+   "agencies": 37,
+   "reported_total": {
+    "合計": 37831
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校105年第2季（105年4月1日至105年6月30日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "105年第3季.xlsx",
+   "period": "105年第3季",
+   "year": 105,
+   "quarter": 3,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/61d31945-471b-422d-983b-20dcae3b3db3.xlsx&nfix=&name=105%e5%b9%b4%e7%ac%ac3%e5%ad%a3.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "6a86b4c8224649758ad86975106b76d64f393937394ae4fbe978fb6d5b687525",
+   "agencies": 37,
+   "reported_total": {
+    "合計": 38240
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校105年第3季（105年7月1日至105年9月30日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "106年度第1季.xlsx",
+   "period": "106年第1季",
+   "year": 106,
+   "quarter": 1,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/36c06516-e677-4fdc-8ffc-04d5ab3ce2e9.xlsx&nfix=&name=106%e5%b9%b4%e5%ba%a6%e7%ac%ac1%e5%ad%a3.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "6653ba8e44a12a99846675d6adc76d4ba00d8acb4e221c0b01d844b74ca0c4a8",
+   "agencies": 37,
+   "reported_total": {
+    "合計": 39345
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校106年第1季（106年1月1日至106年3月31日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "106年度第2季.xlsx",
+   "period": "106年第2季",
+   "year": 106,
+   "quarter": 2,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/afefe334-babe-4ad2-9e4d-929c2358b8d2.xlsx&nfix=&name=106%e5%b9%b4%e5%ba%a6%e7%ac%ac2%e5%ad%a3.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "0f545e1ab56a792fd842f7321b0ce45ee6717aa8d8f2e678e73e4895e9a2ac00",
+   "agencies": 38,
+   "reported_total": {
+    "合計": 39819
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校106年第2季（106年4月1日至106年6月30日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "106年度第3季.xlsx",
+   "period": "106年第3季",
+   "year": 106,
+   "quarter": 3,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/ca243883-4567-42fc-8ad0-f50ed4f57d67.xlsx&nfix=&name=106%e5%b9%b4%e5%ba%a6%e7%ac%ac3%e5%ad%a3.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "574ce99ffdcdf591b2510954bda11cbc3a687febffd425209762de2014627c82",
+   "agencies": 37,
+   "reported_total": {
+    "合計": 40438
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校106年第3季（106年7月1日至106年9月30日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "106年度第4季行政院以外中央政府機關.xlsx",
+   "period": "106年第4季",
+   "year": 106,
+   "quarter": 4,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/0d8f1dca-e79f-4525-8712-8ec2c7eef731.xlsx&nfix=&name=106%e5%b9%b4%e5%ba%a6%e7%ac%ac4%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "e35442865d5a413ec5e8fdc625ca39d43eb0d0cc407bc2dbe8eba50386f57f7f",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 917
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "106年度第4季行政院及所屬機關.xlsx",
+   "period": "106年第4季",
+   "year": 106,
+   "quarter": 4,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/d599de8b-caca-4842-af4e-04442c2b7b2e.xlsx&nfix=&name=106%e5%b9%b4%e5%ba%a6%e7%ac%ac4%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "2310520f32b4508f44facc35c32054361982179b8f7089ab3053c8723f197182",
+   "agencies": 37,
+   "reported_total": {
+    "合計": 40969
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校106年第4季（106年10月1日至106年12月31日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "107年度第1季行政院以外中央政府機關.xlsx",
+   "period": "107年第1季",
+   "year": 107,
+   "quarter": 1,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/30586994-ab5a-4da0-ab3c-14c42cc930d5.xlsx&nfix=&name=107%e5%b9%b4%e5%ba%a6%e7%ac%ac1%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "5eb7e3bd94258af5e95f305fae602d596602cb0cf058a3ab38981e06ec8c72db",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 928
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "107年度第1季行政院及所屬機關.xlsx",
+   "period": "107年第1季",
+   "year": 107,
+   "quarter": 1,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/068e01e9-ca16-4851-8edd-864b1dea24e4.xlsx&nfix=&name=107%e5%b9%b4%e5%ba%a6%e7%ac%ac1%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "349a7d6f812d47238564260eee8f9bedd8c04dbd861a15de6543ecd850f6727e",
+   "agencies": 37,
+   "reported_total": {
+    "合計": 41754
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校107年第1季（107年1月1日至107年3月31日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "107年度第2季行政院以外中央政府機關.xlsx",
+   "period": "107年第2季",
+   "year": 107,
+   "quarter": 2,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/935982c4-63a7-4ea8-81c7-db6e17b88dd4.xlsx&nfix=&name=107%e5%b9%b4%e5%ba%a6%e7%ac%ac2%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "790ed85a0d68b8ecf81d649371acb91d3b77b0a43db20db2e6e04478ede1360f",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 946
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "107年度第2季行政院及所屬機關.xlsx",
+   "period": "107年第2季",
+   "year": 107,
+   "quarter": 2,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/75504d4b-2694-40e6-b197-d679818891c5.xlsx&nfix=&name=107%e5%b9%b4%e5%ba%a6%e7%ac%ac2%e5%ad%a3%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "7435a7b3bd94219361dd55b810f1854a297fddc0706051a0f4a3e6c37a428078",
+   "agencies": 38,
+   "reported_total": {
+    "合計": 42079
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校107年第2季（107年4月1日至107年6月30日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "107年第3季-行政院以外中央政府機關.xlsx",
+   "period": "107年第3季",
+   "year": 107,
+   "quarter": 3,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/1d5523a3-3b6b-4dff-99da-934fbdf48ff2.xlsx&nfix=&name=107%e5%b9%b4%e7%ac%ac3%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "87041c780915f8274765f4fdd0014893d6029bf4925c39b1b04ac8c7b69ca720",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 971
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "107年第3季-行政院及所屬機關.xlsx",
+   "period": "107年第3季",
+   "year": 107,
+   "quarter": 3,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/0c365db0-a0b7-4970-a68b-87be7463fee8.xlsx&nfix=&name=107%e5%b9%b4%e7%ac%ac3%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "b523dd7573f808763d0381e354182fba08df33a0d69cf4c148f03d998de461cb",
+   "agencies": 38,
+   "reported_total": {
+    "合計": 42950
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校107年第3季（107年7月1日至107年9月30日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "107年第4季-行政院以外中央政府機關.xlsx",
+   "period": "107年第4季",
+   "year": 107,
+   "quarter": 4,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/78b629fc-ab37-4497-9c1b-d53035f25ed7.xlsx&nfix=&name=107%e5%b9%b4%e7%ac%ac4%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "2a77ef4aa924282383f69f0248877bbab30261c0486fc6af2d9e7b86b263b677",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 998
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "107年第4季-行政院及所屬機關.xlsx",
+   "period": "107年第4季",
+   "year": 107,
+   "quarter": 4,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/5dfeea24-578b-4c23-ac2e-6f896041873c.xlsx&nfix=&name=107%e5%b9%b4%e7%ac%ac4%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "a81f564f30649f250e890ff9380e74ac6353d8107932f624fc979a4bda1f68c0",
+   "agencies": 38,
+   "reported_total": {
+    "合計": 43622
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校107年第4季（107年10月1日至107年12月31日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "108年第1季-行政院以外中央政府機關.xlsx",
+   "period": "108年第1季",
+   "year": 108,
+   "quarter": 1,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/9837d51b-98bb-4bd9-92c2-1fb6d412fe8e.xlsx&nfix=&name=108%e5%b9%b4%e7%ac%ac1%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "4fec1af2fc0f307c1f0fd27fc8335917a30f085f40ece152e87175e4f8c806f2",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 1288
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "108年第1季-行政院及所屬機關.xlsx",
+   "period": "108年第1季",
+   "year": 108,
+   "quarter": 1,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/a7bd3856-80c7-421a-8902-476f500060ec.xlsx&nfix=&name=108%e5%b9%b4%e7%ac%ac1%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "3b41625ba4e32ed411f2b75b2788af86a5b855e69ca49311dd3a5bd5634b3337",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 45236
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校108年第1季（108年1月1日至108年3月31日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "108年第2季-行政院以外中央政府機關.xlsx",
+   "period": "108年第2季",
+   "year": 108,
+   "quarter": 2,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/4a1906ae-5049-4a01-ac56-86cfb8d5e28e.xlsx&nfix=&name=108%e5%b9%b4%e7%ac%ac2%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "5f895f970856747dd60001211cc8e05a34177fd8a7de9a2127803e8f476414ce",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 1332.5
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "108年第2季-行政院及所屬機關.xlsx",
+   "period": "108年第2季",
+   "year": 108,
+   "quarter": 2,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/78b9e4e1-8461-42f7-9c21-7a4dc070be90.xlsx&nfix=&name=108%e5%b9%b4%e7%ac%ac2%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "abac5462812a11105f09aa26eecb090830350e56fbc1ef8fa4e2a5cc936981f4",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 45378.43
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校108年第2季（108年4月1日至108年6月30日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "108年第3季-行政院以外中央政府機關.xlsx",
+   "period": "108年第3季",
+   "year": 108,
+   "quarter": 3,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/32e39846-a42d-45b1-ace9-72aba5dddc99.xlsx&nfix=&name=108%e5%b9%b4%e7%ac%ac3%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "f31138ea365e655b5460a3d7259f2d5b0773014c826e7dfc09cde5ce0126266e",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 1317.5
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "108年第3季-行政院及所屬機關.xlsx",
+   "period": "108年第3季",
+   "year": 108,
+   "quarter": 3,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/95de0929-7a85-4cc8-82cf-81761d597cec.xlsx&nfix=&name=108%e5%b9%b4%e7%ac%ac3%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "0b2fc98162c893b589a150b16e9ab86285d4e2a9dcb2180c91da97a1cd37ad25",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 46041.16
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校108年第3季（108年7月1日至108年9月30日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "108年第4季-行政院以外中央政府機關.xlsx",
+   "period": "108年第4季",
+   "year": 108,
+   "quarter": 4,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/6c8c4079-b5f4-4405-99e0-b762dd00688b.xlsx&nfix=&name=108%e5%b9%b4%e7%ac%ac4%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "230ef4b91bf3b63da0d10f7d188316dc4ebd720c910bfb436affc17d58397231",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 1292
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "108年第4季-行政院及所屬機關.xlsx",
+   "period": "108年第4季",
+   "year": 108,
+   "quarter": 4,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/c8326e94-358b-423b-9453-caf6ec136d94.xlsx&nfix=&name=108%e5%b9%b4%e7%ac%ac4%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "0fae718e92273358a3cba4792581ba6b7c427e38885f0def7d421a924ac6e468",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 46309.79
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校108年第4季（108年10月1日至108年12月31日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "109年第1季-行政院以外中央政府機關.xlsx",
+   "period": "109年第1季",
+   "year": 109,
+   "quarter": 1,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/313913e2-d658-4758-afa6-f0d6e85aa85d.xlsx&nfix=&name=109%e5%b9%b4%e7%ac%ac1%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "44467957f98301051639ccb7a7a00a311c7bf74079cf6ba27a738ccfaacde70e",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 1410
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "109年第1季-行政院及所屬機關.xlsx",
+   "period": "109年第1季",
+   "year": 109,
+   "quarter": 1,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/859f492b-c19c-4071-bcde-3f443d165d11.xlsx&nfix=&name=109%e5%b9%b4%e7%ac%ac1%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "d34f5b58be9fe00a401018ad477a5a4207099c254a635920a888d73ea032c323",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 47715.93
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校109年第1季（109年1月1日至109年3月31日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "109年第2季-行政院以外中央政府機關.xlsx",
+   "period": "109年第2季",
+   "year": 109,
+   "quarter": 2,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/1467e86a-7041-48c9-9ae9-7651c9550d53.xlsx&nfix=&name=109%e5%b9%b4%e7%ac%ac2%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "4cfa62611c0e6726db164d2a05127d1984d4f9e531650e2a8d51129973bce90b",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 1469
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "109年第2季-行政院及所屬機關.xlsx",
+   "period": "109年第2季",
+   "year": 109,
+   "quarter": 2,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/8d77f954-b912-4f51-923e-e59fd3ddd054.xlsx&nfix=&name=109%e5%b9%b4%e7%ac%ac2%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "f1087ad7eb4ed09fb60ef87c9d11e6561531102af2e2c1c175e36854fe352fa3",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 47938
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校109年第2季（109年4月1日至109年6月30日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "109年第3季-行政院以外中央政府機關.xlsx",
+   "period": "109年第3季",
+   "year": 109,
+   "quarter": 3,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/18553c47-641e-45c8-bce0-cc9a7235a66f.xlsx&nfix=&name=109%e5%b9%b4%e7%ac%ac3%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "985f4f6c5f4db7139f0c7a297ad75f5556d4693df3b1077dab02b1e18d9b0d1a",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 1472
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "109年第3季-行政院及所屬機關.xlsx",
+   "period": "109年第3季",
+   "year": 109,
+   "quarter": 3,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/f120e165-dde7-4308-8f78-de627d7447a8.xlsx&nfix=&name=109%e5%b9%b4%e7%ac%ac3%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "29a0a082f8d6bb7a6c4233833f570e41e0039f7b19a25f705690f2c9a0519cbc",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 48424
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校109年第3季（109年7月1日至109年9月30日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "109年第4季-行政院以外中央政府機關.xlsx",
+   "period": "109年第4季",
+   "year": 109,
+   "quarter": 4,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/b48bc912-1289-4315-b8ad-514dc03c8f99.xlsx&nfix=&name=109%e5%b9%b4%e7%ac%ac4%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "7e8be92114a012854bfee801a9f05c41faea8076ce73bf11d61705927cc226ef",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 1475
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "109年第4季-行政院及所屬機關.xlsx",
+   "period": "109年第4季",
+   "year": 109,
+   "quarter": 4,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202104/87317a01-928e-4046-a536-3b2d43a7ca88.xlsx&nfix=&name=109%e5%b9%b4%e7%ac%ac4%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "3ff98bd9c2de3dd0b34032d5e078fb3fef4e03b7bdef110c59da95fc7f1f820d",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 48812
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校109年第4季（109年10月1日至109年12月31日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "110年第1季-行政院以外中央政府機關.xlsx",
+   "period": "110年第1季",
+   "year": 110,
+   "quarter": 1,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202105/1c8ddbb6-39d2-49fe-a26e-85094aaab43b.xlsx&nfix=&name=110%e5%b9%b4%e7%ac%ac1%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "a57343c5eeef8f9c27905418e773ac629939ff698fd034daed4720d3afeb6fdf",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 1491
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "110年第1季-行政院及所屬機關.xlsx",
+   "period": "110年第1季",
+   "year": 110,
+   "quarter": 1,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202105/cd4fa59d-6b1f-49b6-8062-510f141d88da.xlsx&nfix=&name=110%e5%b9%b4%e7%ac%ac1%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "00de2e937bb0495c624164004ad8f1f69f92fec7232c8acae16441bf1531b9f6",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 49331
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院所屬各機關、事業機構及學校110年第1季（110年1月1日至110年3月31日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "110年第2季-行政院以外中央機關.xlsx",
+   "period": "110年第2季",
+   "year": 110,
+   "quarter": 2,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/e24b365a-64d6-446a-a4a9-db52b8995a4b.xlsx&nfix=&name=110%e5%b9%b4%e7%ac%ac2%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "278dca9f02a1a528dd720aa8f41f8088f4f040bd0f14c773dbb81d57bf0e6083",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 1539
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "110年第2季-行政院及所屬機關.xlsx",
+   "period": "110年第2季",
+   "year": 110,
+   "quarter": 2,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202107/17390ee0-c2a0-449f-abbd-010b86797691.xlsx&nfix=&name=110%e5%b9%b4%e7%ac%ac2%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "aa53bab8c82e9e084c69f49991d12eb3b8d4516a90e1525ae82d257ccb60a884",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 49101
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院及所屬機關、事業機構及學校110年第2季（110年4月1日至110年6月30日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除) 。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "110年第3季-行政院以外中央機關.xlsx",
+   "period": "110年第3季",
+   "year": 110,
+   "quarter": 3,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202111/63d5df46-6fda-4030-b5b6-6cd428397b0c.xlsx&nfix=&name=110%e5%b9%b4%e7%ac%ac3%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "03e53b6be0c53394883d0790d3d471353702b87877d5ad5cb8063c43a86f2567",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 1553
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "110年第3季-行政院及所屬機關.xlsx",
+   "period": "110年第3季",
+   "year": 110,
+   "quarter": 3,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202111/5c2b6b6d-a3f6-4e2f-8400-27d16f86f801.xlsx&nfix=&name=110%e5%b9%b4%e7%ac%ac3%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "a0a5b4c6b8eb6f08057df05e9cd762be7965964d309100b4aa502d48dfd5c23d",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 49618
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院及所屬機關、事業機構及學校110年第3季（110年7月1日至110年9月30日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除)。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "110年第4季-行政院以外中央機關.xlsx",
+   "period": "110年第4季",
+   "year": 110,
+   "quarter": 4,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202202/75b3fb17-97df-4e59-b36c-a0d9c4f02233.xlsx&nfix=&name=110%e5%b9%b4%e7%ac%ac4%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "7563a952950febb44e2e299701147866d8cfeab5299739e6bafb0a63093fb9a2",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 1549
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "110年第4季-行政院及所屬機關.xlsx",
+   "period": "110年第4季",
+   "year": 110,
+   "quarter": 4,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202202/d559c75e-6279-44db-891b-0a63fe3ff02a.xlsx&nfix=&name=110%e5%b9%b4%e7%ac%ac4%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "8c36441af046ec0d79911e3ec89961dc03f6ea05cafed4ecfbb7b4683011c8ed",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 49879
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院及所屬機關、事業機構及學校110年第4季（110年10月1日至110年12月31日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除)。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "111年第1季-行政院以外中央機關.xlsx",
+   "period": "111年第1季",
+   "year": 111,
+   "quarter": 1,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202205/cfc7ce31-72b2-448c-8898-96c91ab52a64.xlsx&nfix=&name=111%e5%b9%b4%e7%ac%ac1%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "bcaa8578f28e70832356c809cae883e293eed9b51673d90802745c80df56749f",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 1601
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "111年第1季-行政院及所屬機關.xlsx",
+   "period": "111年第1季",
+   "year": 111,
+   "quarter": 1,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202205/afbb21c6-489f-493d-84f2-f02688073da1.xlsx&nfix=&name=111%e5%b9%b4%e7%ac%ac1%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "815d7700045ce980df6f3df71118b66ef1008f2f9e8ea56aa764957a01b66fb5",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 49439
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院及所屬機關、事業機構及學校111年第1季（111年1月1日至111年3月31日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除)。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "111年第2季-行政院以外中央機關.xlsx",
+   "period": "111年第2季",
+   "year": 111,
+   "quarter": 2,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202208/b26a9941-e43c-4b63-b670-c650a281f439.xlsx&nfix=&name=111%e5%b9%b4%e7%ac%ac2%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "d30a779a6f36657bd2e22e69e39faa30e86b8c3971716d58fbd01d583290e34a",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 1624
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "111年第2季-行政院及所屬機關.xlsx",
+   "period": "111年第2季",
+   "year": 111,
+   "quarter": 2,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202208/fff52d54-2596-4db3-b0b7-9742b979cec8.xlsx&nfix=&name=111%e5%b9%b4%e7%ac%ac2%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "ec35a6d165872bc7dda007d03e93a3b7dd783b3490d76e597f5165f5b21645f6",
+   "agencies": 34,
+   "reported_total": {
+    "合計": 49483
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院及所屬機關、事業機構及學校111年第2季（111年4月1日至111年6月30日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除)。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "111年第3季-行政院以外中央機關.xlsx",
+   "period": "111年第3季",
+   "year": 111,
+   "quarter": 3,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202211/8f9abebe-ddf8-4684-ab9f-1b4b6821648e.xlsx&nfix=&name=111%e5%b9%b4%e7%ac%ac3%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "f97199e07e70a8cdc46c75703dbf2cf65eb1b09e6b6d3a683652639ae303371a",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 1623
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "111年第3季-行政院及所屬機關.xlsx",
+   "period": "111年第3季",
+   "year": 111,
+   "quarter": 3,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202211/4858120a-bdbb-4d3a-b612-45d30695ef1b.xlsx&nfix=&name=111%e5%b9%b4%e7%ac%ac3%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "706f18c39987941c9fa398ec5002bc239785f11a535ec9292709e07802c542c7",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 49645
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院及所屬機關、事業機構及學校111年第3季（111年7月1日至111年9月30日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除)。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "111年第４季-行政院以外中央機關.xlsx",
+   "period": "111年第4季",
+   "year": 111,
+   "quarter": 4,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202303/1768970a-f7dc-40a8-8fc9-0bd22a7a28cb.xlsx&nfix=&name=111%e5%b9%b4%e7%ac%ac%ef%bc%94%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "84fed9076c6061e44f66c092af11a7c7a9aa688585f3ed73da69749bac35e661",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 1592.5
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "111年第４季-行政院及所屬機關.xlsx",
+   "period": "111年第4季",
+   "year": 111,
+   "quarter": 4,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202303/3449a1a3-5565-4ede-a57c-b1ed25d7dc07.xlsx&nfix=&name=111%e5%b9%b4%e7%ac%ac%ef%bc%94%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "ca53168c1da896025f7a1c69df9848f89f652f4b79657d30bb4f60373da166cc",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 50171.74
+   },
+   "part_time_excluded": null,
+   "note": "備註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院及所屬機關、事業機構及學校111年第4季（111年10月1日至111年12月31日止）實際運用之勞務承攬派駐人數，占行政院及所屬機關(構)整體人力（含各類預算員額數及多元人力人數）約11.5%。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數、年資估算不易，因此未將勞務承攬派駐人員在本機關服務年資納入勞務承攬調查範圍，調查人數則界定為本季之工作日全日均於機關場所辦理是項業務者（按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除）。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "112年第1季-行政院以外中央機關.xlsx",
+   "period": "112年第1季",
+   "year": 112,
+   "quarter": 1,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202305/fdfe41c1-564b-44f7-a3fc-fe5076e606a8.xlsx&nfix=&name=112%e5%b9%b4%e7%ac%ac1%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "81ef1eb24e4b318580b4acfed950816b4bb37306e735ef768e65322cb6874e6e",
+   "agencies": 14,
+   "reported_total": {
+    "合計": 1665
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "112年第1季-行政院及所屬機關.xlsx",
+   "period": "112年第1季",
+   "year": 112,
+   "quarter": 1,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202305/7a2826e9-cdb0-4bb0-9e9a-a5c9ff856178.xlsx&nfix=&name=112%e5%b9%b4%e7%ac%ac1%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "87dc52122dd7c57d99cfcb0b6eae17fd0fda4844aec414fedca5a026dd9ff121",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 51097
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院及所屬機關、事業機構及學校112年第1季（112年1月1日至112年3月31日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除)。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "112年第2季-行政院以外中央機關.xlsx",
+   "period": "112年第2季",
+   "year": 112,
+   "quarter": 2,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202308/68b93e12-ce91-4b22-9149-10162b293375.xlsx&nfix=&name=112%e5%b9%b4%e7%ac%ac2%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "a6383ba395cc0df959e4091a910f0cbcfe23b9d3e86dceeb9897c1f9357971f6",
+   "agencies": 13,
+   "reported_total": {
+    "合計": 1711
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "112年第2季-行政院及所屬機關.xlsx",
+   "period": "112年第2季",
+   "year": 112,
+   "quarter": 2,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202308/9338166a-a5af-4cb6-95e6-42c170f8a856.xlsx&nfix=&name=112%e5%b9%b4%e7%ac%ac2%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "dfcbfa1c47d4d010ead5b9f9238607d8a1e67166a364a810c1dfa0608f5f3137",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 51517
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院及所屬機關、事業機構及學校112年第2季（112年4月1日至112年6月30日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除)。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "112年第3季-行政院以外中央機關.xlsx",
+   "period": "112年第3季",
+   "year": 112,
+   "quarter": 3,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202311/adbef12c-10bb-4167-af71-dce7485bd891.xlsx&nfix=&name=112%e5%b9%b4%e7%ac%ac3%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "876a36f48c16cbfc356a5f07283b469641fac3878d9799829887b99b812e638e",
+   "agencies": 13,
+   "reported_total": {
+    "合計": 1731
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "112年第3季-行政院及所屬機關.xlsx",
+   "period": "112年第3季",
+   "year": 112,
+   "quarter": 3,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202311/e95142e9-efd0-4eb0-9be9-dd29d4efc89f.xlsx&nfix=&name=112%e5%b9%b4%e7%ac%ac3%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "e78b71b51957395cc9866ad7f33e66b9c3a6a09f1aeec43da4114a8f18a06f4b",
+   "agencies": 35,
+   "reported_total": {
+    "合計": 51760
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院及所屬機關、事業機構及學校112年第3季（112年7月1日至112年9月30日止）實際運用之勞務承攬派駐人數。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數估算不易，因此將勞務承攬調查範圍界定為本季之工作日全日均於機關場所辦理是項業務者(按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除)。"
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "112年第4季-行政院以外中央機關.xlsx",
+   "period": "112年第4季",
+   "year": 112,
+   "quarter": 4,
+   "scope": "行政院以外中央機關",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202402/ff2e9b31-5261-46a4-8bff-74a42cca7421.xlsx&nfix=&name=112%e5%b9%b4%e7%ac%ac4%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e4%bb%a5%e5%a4%96%e4%b8%ad%e5%a4%ae%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "1ab7aa0033bd375c2cd44cd9d7b524f5bd80c7b492ff13d70cd00ebec5a5f9a3",
+   "agencies": 13,
+   "reported_total": {
+    "合計": 1733
+   },
+   "part_time_excluded": null,
+   "note": ""
+  },
+  {
+   "kind": "勞務承攬",
+   "file": "112年第4季-行政院及所屬機關.xlsx",
+   "period": "112年第4季",
+   "year": 112,
+   "quarter": 4,
+   "scope": "行政院所屬",
+   "download_url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202402/817f5a10-f941-42ee-9d14-afbf8614de68.xlsx&nfix=&name=112%e5%b9%b4%e7%ac%ac4%e5%ad%a3-%e8%a1%8c%e6%94%bf%e9%99%a2%e5%8f%8a%e6%89%80%e5%b1%ac%e6%a9%9f%e9%97%9c.xlsx",
+   "page_url": "https://www.dgpa.gov.tw/mp/info?mid=152&uid=575&pid=10624",
+   "sha256": "3d7608c885091cf0adaeb4e54bed49f04481e783f2346d015996171255b8f4f3",
+   "agencies": 36,
+   "reported_total": {
+    "合計": 52051
+   },
+   "part_time_excluded": null,
+   "note": "註： 1.本表係依立法院決議，由本總處彙整行政院所屬各機關運用勞務承攬情形後，公布於本總處全球資訊網。 2.本表調查範圍為行政院及所屬機關、事業機構及學校112年第4季（112年10月1日至112年12月31日止）實際運用之勞務承攬派駐人數，占行政院及所屬機關(構)整體人力（含各類預算員額數及多元人力人數）約11.9%。 3.因勞務承攬係由廠商自行僱用及管理，機關不得介入廠商用人權，人數、年資估算不易，因此未將勞務承攬派駐人員在本機關服務年資納入勞務承攬調查範圍，調查人數則界定為本季之工作日全日均於機關場所辦理是項業務者（按：至部分工時、提供勞務期間未足一季及未在機關場所提供勞務之人力因無法確切估算，爰均予以排除）。"
+  }
+ ],
+ "yearbook_crosscheck": [
+  {
+   "period": "107年第2季",
+   "org_type": "公立學校",
+   "專區": 4200,
+   "年報附表6": 4200,
+   "match": true
+  },
+  {
+   "period": "107年第2季",
+   "org_type": "公立醫療機構",
+   "專區": 29209,
+   "年報附表6": 29209,
+   "match": true
+  },
+  {
+   "period": "107年第2季",
+   "org_type": "行政機關",
+   "專區": 5133,
+   "年報附表6": 5133,
+   "match": true
+  },
+  {
+   "period": "107年第3季",
+   "org_type": "公立學校",
+   "專區": 4671,
+   "年報附表6": 4671,
+   "match": true
+  },
+  {
+   "period": "107年第3季",
+   "org_type": "公立醫療機構",
+   "專區": 30204,
+   "年報附表6": 30204,
+   "match": true
+  },
+  {
+   "period": "107年第3季",
+   "org_type": "行政機關",
+   "專區": 5204,
+   "年報附表6": 5204,
+   "match": true
+  },
+  {
+   "period": "107年第4季",
+   "org_type": "公立學校",
+   "專區": 4599,
+   "年報附表6": 4599,
+   "match": true
+  },
+  {
+   "period": "107年第4季",
+   "org_type": "公立醫療機構",
+   "專區": 30586,
+   "年報附表6": 30586,
+   "match": true
+  },
+  {
+   "period": "107年第4季",
+   "org_type": "行政機關",
+   "專區": 5218,
+   "年報附表6": 5218,
+   "match": true
+  },
+  {
+   "period": "108年第1季",
+   "org_type": "公立學校",
+   "專區": 4348,
+   "年報附表6": 4348,
+   "match": true
+  },
+  {
+   "period": "108年第1季",
+   "org_type": "公立醫療機構",
+   "專區": 30427,
+   "年報附表6": 30427,
+   "match": true
+  },
+  {
+   "period": "108年第1季",
+   "org_type": "行政機關",
+   "專區": 7633,
+   "年報附表6": 7633,
+   "match": true
+  },
+  {
+   "period": "108年第2季",
+   "org_type": "公立學校",
+   "專區": 4389,
+   "年報附表6": 4389,
+   "match": true
+  },
+  {
+   "period": "108年第2季",
+   "org_type": "公立醫療機構",
+   "專區": 30545,
+   "年報附表6": 30545,
+   "match": true
+  },
+  {
+   "period": "108年第2季",
+   "org_type": "行政機關",
+   "專區": 7915,
+   "年報附表6": 7915,
+   "match": true
+  },
+  {
+   "period": "108年第3季",
+   "org_type": "公立學校",
+   "專區": 4690,
+   "年報附表6": 4690,
+   "match": true
+  },
+  {
+   "period": "108年第3季",
+   "org_type": "公立醫療機構",
+   "專區": 31934,
+   "年報附表6": 31934,
+   "match": true
+  },
+  {
+   "period": "108年第3季",
+   "org_type": "行政機關",
+   "專區": 8023,
+   "年報附表6": 8023,
+   "match": true
+  },
+  {
+   "period": "108年第4季",
+   "org_type": "公立學校",
+   "專區": 4333,
+   "年報附表6": 4333,
+   "match": true
+  },
+  {
+   "period": "108年第4季",
+   "org_type": "公立醫療機構",
+   "專區": 32829,
+   "年報附表6": 32829,
+   "match": true
+  },
+  {
+   "period": "108年第4季",
+   "org_type": "行政機關",
+   "專區": 7859,
+   "年報附表6": 7859,
+   "match": true
+  },
+  {
+   "period": "109年第1季",
+   "org_type": "公立學校",
+   "專區": 4447,
+   "年報附表6": 4447,
+   "match": true
+  },
+  {
+   "period": "109年第1季",
+   "org_type": "公立醫療機構",
+   "專區": 32823,
+   "年報附表6": 32823,
+   "match": true
+  },
+  {
+   "period": "109年第1季",
+   "org_type": "行政機關",
+   "專區": 10110,
+   "年報附表6": 10110,
+   "match": true
+  },
+  {
+   "period": "109年第2季",
+   "org_type": "公立學校",
+   "專區": 4754,
+   "年報附表6": 4754,
+   "match": true
+  },
+  {
+   "period": "109年第2季",
+   "org_type": "公立醫療機構",
+   "專區": 32838,
+   "年報附表6": 32838,
+   "match": true
+  },
+  {
+   "period": "109年第2季",
+   "org_type": "行政機關",
+   "專區": 10772,
+   "年報附表6": 10772,
+   "match": true
+  },
+  {
+   "period": "109年第3季",
+   "org_type": "公立學校",
+   "專區": 5049,
+   "年報附表6": 5049,
+   "match": true
+  },
+  {
+   "period": "109年第3季",
+   "org_type": "公立醫療機構",
+   "專區": 34162,
+   "年報附表6": 34162,
+   "match": true
+  },
+  {
+   "period": "109年第3季",
+   "org_type": "行政機關",
+   "專區": 10103,
+   "年報附表6": 10103,
+   "match": true
+  },
+  {
+   "period": "109年第4季",
+   "org_type": "公立學校",
+   "專區": 5099,
+   "年報附表6": 5099,
+   "match": true
+  },
+  {
+   "period": "109年第4季",
+   "org_type": "公立醫療機構",
+   "專區": 34870,
+   "年報附表6": 34870,
+   "match": true
+  },
+  {
+   "period": "109年第4季",
+   "org_type": "行政機關",
+   "專區": 9955,
+   "年報附表6": 9955,
+   "match": true
+  },
+  {
+   "period": "110年第1季",
+   "org_type": "公立學校",
+   "專區": 4832,
+   "年報附表6": 4832,
+   "match": true
+  },
+  {
+   "period": "110年第1季",
+   "org_type": "公立醫療機構",
+   "專區": 34595,
+   "年報附表6": 34595,
+   "match": true
+  },
+  {
+   "period": "110年第1季",
+   "org_type": "行政機關",
+   "專區": 10168,
+   "年報附表6": 10168,
+   "match": true
+  },
+  {
+   "period": "110年第2季",
+   "org_type": "公立學校",
+   "專區": 4976,
+   "年報附表6": 4976,
+   "match": true
+  },
+  {
+   "period": "110年第2季",
+   "org_type": "公立醫療機構",
+   "專區": 34545,
+   "年報附表6": 34545,
+   "match": true
+  },
+  {
+   "period": "110年第2季",
+   "org_type": "行政機關",
+   "專區": 10407,
+   "年報附表6": 10407,
+   "match": true
+  },
+  {
+   "period": "110年第3季",
+   "org_type": "公立學校",
+   "專區": 5208,
+   "年報附表6": 5208,
+   "match": true
+  },
+  {
+   "period": "110年第3季",
+   "org_type": "公立醫療機構",
+   "專區": 35523,
+   "年報附表6": 35523,
+   "match": true
+  },
+  {
+   "period": "110年第3季",
+   "org_type": "行政機關",
+   "專區": 10202,
+   "年報附表6": 10202,
+   "match": true
+  },
+  {
+   "period": "110年第4季",
+   "org_type": "公立學校",
+   "專區": 5416,
+   "年報附表6": 5416,
+   "match": true
+  },
+  {
+   "period": "110年第4季",
+   "org_type": "公立醫療機構",
+   "專區": 35988,
+   "年報附表6": 35988,
+   "match": true
+  },
+  {
+   "period": "110年第4季",
+   "org_type": "行政機關",
+   "專區": 10204,
+   "年報附表6": 10204,
+   "match": true
+  },
+  {
+   "period": "111年第1季",
+   "org_type": "公立學校",
+   "專區": 5262,
+   "年報附表6": 5262,
+   "match": true
+  },
+  {
+   "period": "111年第1季",
+   "org_type": "公立醫療機構",
+   "專區": 35927,
+   "年報附表6": 35927,
+   "match": true
+  },
+  {
+   "period": "111年第1季",
+   "org_type": "行政機關",
+   "專區": 10790,
+   "年報附表6": 10790,
+   "match": true
+  },
+  {
+   "period": "111年第2季",
+   "org_type": "公立學校",
+   "專區": 5421,
+   "年報附表6": 5421,
+   "match": true
+  },
+  {
+   "period": "111年第2季",
+   "org_type": "公立醫療機構",
+   "專區": 36138,
+   "年報附表6": 36138,
+   "match": true
+  },
+  {
+   "period": "111年第2季",
+   "org_type": "行政機關",
+   "專區": 11174,
+   "年報附表6": 11174,
+   "match": true
+  },
+  {
+   "period": "111年第3季",
+   "org_type": "公立學校",
+   "專區": 5476,
+   "年報附表6": 5476,
+   "match": true
+  },
+  {
+   "period": "111年第3季",
+   "org_type": "公立醫療機構",
+   "專區": 37182,
+   "年報附表6": 37182,
+   "match": true
+  },
+  {
+   "period": "111年第3季",
+   "org_type": "行政機關",
+   "專區": 10902,
+   "年報附表6": 10902,
+   "match": true
+  },
+  {
+   "period": "111年第4季",
+   "org_type": "公立學校",
+   "專區": 5549,
+   "年報附表6": 5549,
+   "match": true
+  },
+  {
+   "period": "111年第4季",
+   "org_type": "公立醫療機構",
+   "專區": 37760,
+   "年報附表6": 37760,
+   "match": true
+  },
+  {
+   "period": "111年第4季",
+   "org_type": "行政機關",
+   "專區": 10808,
+   "年報附表6": 10808,
+   "match": true
+  },
+  {
+   "period": "112年第1季",
+   "org_type": "公立學校",
+   "專區": 5155,
+   "年報附表6": 5155,
+   "match": true
+  },
+  {
+   "period": "112年第1季",
+   "org_type": "公立醫療機構",
+   "專區": 37441,
+   "年報附表6": 37441,
+   "match": true
+  },
+  {
+   "period": "112年第1季",
+   "org_type": "行政機關",
+   "專區": 10778,
+   "年報附表6": 10778,
+   "match": true
+  },
+  {
+   "period": "112年第2季",
+   "org_type": "公立學校",
+   "專區": 5307,
+   "年報附表6": 5307,
+   "match": true
+  },
+  {
+   "period": "112年第2季",
+   "org_type": "公立醫療機構",
+   "專區": 37707,
+   "年報附表6": 37707,
+   "match": true
+  },
+  {
+   "period": "112年第2季",
+   "org_type": "行政機關",
+   "專區": 11037,
+   "年報附表6": 11037,
+   "match": true
+  },
+  {
+   "period": "112年第3季",
+   "org_type": "公立學校",
+   "專區": 5656,
+   "年報附表6": 5656,
+   "match": true
+  },
+  {
+   "period": "112年第3季",
+   "org_type": "公立醫療機構",
+   "專區": 38599,
+   "年報附表6": 38599,
+   "match": true
+  },
+  {
+   "period": "112年第3季",
+   "org_type": "行政機關",
+   "專區": 10862,
+   "年報附表6": 10862,
+   "match": true
+  },
+  {
+   "period": "112年第4季",
+   "org_type": "公立學校",
+   "專區": 5882,
+   "年報附表6": 5882,
+   "match": true
+  },
+  {
+   "period": "112年第4季",
+   "org_type": "公立醫療機構",
+   "專區": 38902,
+   "年報附表6": 38902,
+   "match": true
+  },
+  {
+   "period": "112年第4季",
+   "org_type": "行政機關",
+   "專區": 11058,
+   "年報附表6": 11058,
+   "match": true
+  }
+ ],
+ "problems": [],
+ "files_with_decimals": [
+  "103年第1季.xlsx",
+  "108年第2季-行政院以外中央政府機關.xlsx",
+  "108年第2季-行政院及所屬機關.xlsx",
+  "108年第3季-行政院以外中央政府機關.xlsx",
+  "108年第3季-行政院及所屬機關.xlsx",
+  "108年第4季-行政院及所屬機關.xlsx",
+  "109年第1季-行政院及所屬機關.xlsx",
+  "111年第４季-行政院以外中央機關.xlsx",
+  "111年第４季-行政院及所屬機關.xlsx"
+ ]
+}

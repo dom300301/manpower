@@ -15,6 +15,8 @@
   data/reports.json     立法院法制局／預算中心報告（補抓後）
   data/reports_oversight.json 監察院／審計部文件（補抓後）
   data/literature.json  學術文獻（補抓後）
+  data/multi_manpower.csv          約用人員／勞務承攬人數（scripts/build_multi_manpower.py 產出）
+  data/multi_manpower_sources.json 上述資料之來源檔清單與檔內備註
 """
 import csv
 import json
@@ -101,6 +103,34 @@ def derived_rows(rows):
     return out
 
 
+def load_multi():
+    """約用人員／勞務承攬：壓縮成「來源檔清單＋資料列陣列」嵌入網頁，避免每列重複來源字串。"""
+    path = os.path.join(DATA, 'multi_manpower.csv')
+    if not os.path.exists(path):
+        print('  [缺] multi_manpower.csv（以空資料代替）')
+        return {'files': [], 'rows': []}
+    mpath = os.path.join(DATA, 'multi_manpower_sources.json')
+    meta = json.load(open(mpath, encoding='utf-8')) if os.path.exists(mpath) else {}
+    notes = {(f['kind'], f['period'], f['scope']): f for f in meta.get('files', [])} if meta else {}
+    files, idx, rows = [], {}, []
+    with open(path, encoding='utf-8-sig', newline='') as f:
+        for r in csv.DictReader(f):
+            key = (r['kind'], r['period'], r['scope'], r['source_url'])
+            if key not in idx:
+                m = notes.get(key[:3], {})
+                idx[key] = len(files)
+                files.append({'kind': r['kind'], 'period': r['period'], 'scope': r['scope'],
+                              'name': r['source_name'], 'url': r['source_url'],
+                              'note': m.get('note', '') if r['row_type'] != '年報合計' else r['note'],
+                              'part_time': m.get('part_time_excluded')})
+            v = float(r['value'])
+            rows.append([r['kind'], int(r['year']), int(r['quarter']), r['scope'], r['agency_now'], r['agency_raw'],
+                         r['org_type'], int(v) if v == int(v) else v, r['row_type'], idx[key]])
+    print(f'  [讀] multi_manpower.csv：{len(rows)} 筆，來源檔 {len(files)} 個')
+    return {'files': files, 'rows': rows, 'pages': meta.get('pages', {}),
+            'crosscheck': meta.get('yearbook_crosscheck', []), 'decimals': meta.get('files_with_decimals', [])}
+
+
 def main():
     check_only = '--check' in sys.argv
     print('讀取資料檔…')
@@ -114,6 +144,7 @@ def main():
         'local_gov': load_json('local_gov.json', []),
         'reports': load_json('reports.json', []) + load_json('reports_oversight.json', []),
         'literature': load_json('literature.json', []),
+        'multi': load_multi(),
     }
     if check_only:
         print('檢查完成。')
