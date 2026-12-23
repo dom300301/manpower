@@ -93,6 +93,8 @@ svg.chart{width:100%;height:340px;display:block}
     <button role="tab" data-tab="timeline">沿革</button>
     <button role="tab" data-tab="compare">權益對照</button>
     <button role="tab" data-tab="headcount">員額趨勢</button>
+    <button role="tab" data-tab="tempstaff">約用人員統計</button>
+    <button role="tab" data-tab="outsourcing">勞務承攬統計</button>
     <button role="tab" data-tab="local">地方樣態</button>
     <button role="tab" data-tab="reports">報告文獻</button>
   </nav>
@@ -145,6 +147,77 @@ svg.chart{width:100%;height:340px;display:block}
   <details><summary>資料表（含來源）</summary><div class="tablewrap"><table id="hctable"></table></div></details>
   <p class="note">提示：「目的二對照（實有）」疊合人事總處實有人數與約用人員；「目的二對照（法定分類）」顯示主計總處員額彙計表的總員額法第一、二類預算員額（110 年度起為 108 年修法後定義，第一類不含公立醫院職員）；分析結論見 research/06_人力消長分析.md。類別名稱含「Q4」或「近似」者為建檔時合成之序列，來源與計算方式見資料表備註。</p>
 </section>
+<section id="tab-tempstaff" hidden>
+  <div class="toolbar">
+    <label class="note">檢視 <select id="tsview"><option value="scope">依範圍比較</option><option value="type">依機構類型（行政院所屬）</option></select></label>
+    <label class="note">主管機關 <select id="tsagency"></select></label>
+    <label class="note">頻率 <select id="tsfreq"><option value="Q">每季</option><option value="Y">每年（第4季底）</option></select></label>
+    <button class="chip" id="tspt" aria-pressed="false" title="107年第2季起，表內只計全日工時；部分工時人數另見檔內備註">加上部分工時（另計）</button>
+  </div>
+  <div class="grid2" id="tskpi"></div>
+  <div class="chartcard">
+    <h3 id="tstitle">約用人員人數</h3>
+    <div class="sub" id="tssub"></div>
+    <div class="legend" id="tslegend"></div>
+    <svg class="chart" id="tssvg" role="img" aria-label="約用人員人數折線圖"></svg>
+    <div class="tip" id="tstip"></div>
+  </div>
+  <div class="toolbar">
+    <label class="note">各主管機關明細　期別 <select id="tsperiod"></select></label>
+    <input type="search" id="tsq" placeholder="篩選機關名稱">
+    <button class="chip" id="tscsv">下載約用人員資料（CSV）</button>
+    <span class="count" id="tscount"></span>
+  </div>
+  <div class="tablewrap"><table id="tstable"></table></div>
+  <details class="card" style="margin-top:12px"><summary>名詞與資料說明</summary>
+    <ul class="note">
+      <li>約用人員：依「行政院及所屬各機關學校約用人員進用及運用要點」以人事費以外經費進用、適用勞動基準法之人員；113年1月30日前稱「臨時人員」。不列預算員額，不含聘用、約僱人員及技工工友。</li>
+      <li>資料來源：人事總處「委外及多元人力運用專區」〈約用人員（113年1月30日前為臨時人員）歷年統計資料〉，每季基準日（3/31、6/30、9/30、12/31）各主管機關（含所屬機關、學校）填報之實際進用人數。</li>
+      <li>統計口徑變動：<b>107年第2季起只計「全日工時」人員</b>，部分工時人數改於檔內備註另列（可按上方「加上部分工時」對照）；106年第3季起行政院所屬分「行政機關、公立學校、公立醫療機構」三類；106年第4季起另公布行政院以外中央機關（總統府、中央研究院、五院所屬等）。</li>
+      <li>108年第1季起行政機關人數明顯增加，時間點與「行政院暨所屬機關（構）檢討運用勞動派遣實施計畫」（107.7.18，110年起不再運用派遣）推動派遣改自僱相符。</li>
+      <li>113年第1季以後專區尚未公布分機關檔，圖中改以公教人力統計年報附表6（行政院所屬三類合計）補上，故無分機關明細，也無行政院以外中央機關。專區與年報重疊之107年第2季至112年第4季，三類人數逐期核對一致。</li>
+      <li>主管機關篩選依現行機關歸併改制前名稱（例：行政院衛生署→衛生福利部）；明細表「原名」欄保留原檔名稱。</li>
+    </ul>
+  </details>
+</section>
+<section id="tab-outsourcing" hidden>
+  <div class="toolbar">
+    <label class="note">主管機關 <select id="osagency"></select></label>
+    <label class="note">頻率 <select id="osfreq"><option value="Q">每季</option><option value="Y">每年（第4季底）</option></select></label>
+  </div>
+  <div class="grid2" id="oskpi"></div>
+  <div class="chartcard">
+    <h3 id="ostitle">勞務承攬派駐人數</h3>
+    <div class="sub" id="ossub"></div>
+    <div class="legend" id="oslegend"></div>
+    <svg class="chart" id="ossvg" role="img" aria-label="勞務承攬人數折線圖"></svg>
+    <div class="tip" id="ostip"></div>
+  </div>
+  <div class="chartcard">
+    <h3 id="cmptitle">約用人員與勞務承攬對照</h3>
+    <div class="sub">兩者都不列預算員額：約用人員由機關自行僱用並指揮監督；勞務承攬由廠商僱用，機關只驗收工作成果。<label class="note"> 範圍 <select id="cmpscope"><option>中央機關合計</option><option>行政院所屬</option><option>行政院以外中央機關</option></select></label></div>
+    <div class="legend" id="cmplegend"></div>
+    <svg class="chart" id="cmpsvg" role="img" aria-label="約用人員與勞務承攬對照折線圖"></svg>
+    <div class="tip" id="cmptip"></div>
+  </div>
+  <div class="toolbar">
+    <label class="note">各主管機關明細　期別 <select id="osperiod"></select></label>
+    <input type="search" id="osq" placeholder="篩選機關名稱">
+    <button class="chip" id="oscsv">下載勞務承攬資料（CSV）</button>
+    <span class="count" id="oscount"></span>
+  </div>
+  <div class="tablewrap"><table id="ostable"></table></div>
+  <details class="card" style="margin-top:12px"><summary>名詞與資料說明</summary>
+    <ul class="note">
+      <li>勞務承攬：機關以勞務採購方式委由廠商完成一定工作（民法第490條），派駐人員由廠商僱用及管理，機關不得指揮監督個別人員；常見於清潔、保全、總機、檔案管理、駕駛等業務。</li>
+      <li>資料來源：人事總處「委外及多元人力運用專區」〈運用勞務承攬人數統計〉，依立法院決議由各機關查填。100、101年為年底人數，102年起按季公布；106年第4季起另公布行政院以外中央機關。</li>
+      <li>計算範圍：行政院所屬含各機關、<b>事業機構</b>及學校。只計本季工作日全日均在機關場所提供勞務者，部分工時、提供勞務未滿一季及不在機關場所者不列入，因此是保守估計。</li>
+      <li>108年第2季至109年第1季、103年第1季、111年第4季等期，原檔部分機關填報含小數（如 5,958.71 人），本頁照錄；檔內合計與各機關加總相符。</li>
+      <li>專區目前公布至112年第4季。對照圖中，約用人員只取專區各期（不含年報補列期），兩者範圍一致時才計算合計。</li>
+      <li>主管機關篩選依現行機關歸併改制前名稱；明細表「原名」欄保留原檔名稱。</li>
+    </ul>
+  </details>
+</section>
 <section id="tab-local" hidden>
   <div class="toolbar">
     <input type="search" id="lgq" placeholder="搜尋縣市或規定內容">
@@ -181,7 +254,7 @@ if (!DATA) document.body.innerHTML = '<p class="empty">尚未建檔：請執行 
 
 /* ---------- 分頁 ---------- */
 const tabs = [...document.querySelectorAll('#nav button')];
-function showTab(name){ tabs.forEach(b=>b.setAttribute('aria-selected', b.dataset.tab===name)); document.querySelectorAll('main > section').forEach(s=>s.hidden = s.id!=='tab-'+name); try{localStorage.setItem('cm.tab',name);}catch(e){} if(name==='headcount') drawChart(); }
+function showTab(name){ tabs.forEach(b=>b.setAttribute('aria-selected', b.dataset.tab===name)); document.querySelectorAll('main > section').forEach(s=>s.hidden = s.id!=='tab-'+name); try{localStorage.setItem('cm.tab',name);}catch(e){} if(name==='headcount') drawChart(); if(name==='tempstaff') tsDraw(); if(name==='outsourcing') osDraw(); }
 tabs.forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
 let initTab='laws'; try{ initTab = localStorage.getItem('cm.tab')||'laws'; }catch(e){}
 
@@ -344,6 +417,128 @@ function renderHcTable(rows){
 }
 window.addEventListener('resize',()=>drawChart());
 
+/* ---------- 約用人員／勞務承攬 ---------- */
+const MM=(DATA&&DATA.multi)||{files:[],rows:[]};
+const mm=(MM.rows||[]).map(a=>({kind:a[0],year:a[1],q:a[2]||4,annual:!a[2],scope:a[3],agency:a[4],raw:a[5],type:a[6],value:a[7],rt:a[8],f:a[9]}));
+const SC_IN='行政院所屬', SC_OUT='行政院以外中央機關', SC_ALL='中央機關合計';
+const pk=(y,q)=>y*10+q, plab=p=>{const y=Math.floor(p/10),q=p%10;return `${y}Q${q}`;}, plabLong=p=>{const y=Math.floor(p/10),q=p%10;return `${y}年第${q}季`;};
+const mmIdx=new Map(); // kind|scope|period|agency → rows
+for(const r of mm){ const k=[r.kind,r.scope,pk(r.year,r.q),r.rt==='機關'?r.agency:'*'].join('|'); if(!mmIdx.has(k))mmIdx.set(k,[]); mmIdx.get(k).push(r); }
+function mmVal(kind,scope,p,{agency=null,type='合計',src=null}={}){
+  if(scope===SC_ALL){ const a=mmVal(kind,SC_IN,p,{agency,type,src}), b=mmVal(kind,SC_OUT,p,{agency,type,src}); if(agency) return a==null&&b==null?null:(a||0)+(b||0); return a==null||b==null?null:a+b; }
+  let rs=mmIdx.get([kind,scope,p,agency||'*'].join('|'))||[];
+  if(!agency) rs=rs.filter(r=>r.rt==='檔內合計'||r.rt==='年報合計'||(type==='部分工時'&&r.rt==='部分工時(另計)'));
+  if(src==='file') rs=rs.filter(r=>r.rt!=='年報合計');
+  if(type==='合計') rs=rs.filter(r=>r.type!=='部分工時'); else rs=rs.filter(r=>r.type===type);
+  if(!rs.length) return null; return Math.round(rs.reduce((s,r)=>s+Number(r.value),0)*100)/100;
+}
+function mmPeriods(kind,freq){ const ps=[...new Set(mm.filter(r=>r.kind===kind).map(r=>pk(r.year,r.q)))].sort((a,b)=>a-b); return freq==='Y'?ps.filter(p=>p%10===4):ps; }
+function mmAgencies(kind){ const m=new Map(); mm.filter(r=>r.kind===kind&&r.rt==='機關').forEach(r=>{ if(!m.has(r.agency))m.set(r.agency,new Set()); m.get(r.agency).add(r.scope); }); return [...m.entries()].sort((a,b)=>(a[1].has(SC_IN)?0:1)-(b[1].has(SC_IN)?0:1)||a[0].localeCompare(b[0],'zh-Hant')); }
+function mmAgencySelect(sel,kind){ sel.innerHTML=''; sel.append(el('option',{value:''},'全部（不分機關）')); let grp=null; for(const [a,sc] of mmAgencies(kind)){ const g=sc.has(SC_IN)?SC_IN:SC_OUT; if(g!==grp){grp=g; sel.append(el('optgroup',{label:g}));} sel.lastChild.append(el('option',{value:a},a)); } }
+function mmChart(svg,tip,labels,series,note){
+  if(!svg||svg.closest('section').hidden)return; svg.innerHTML='';
+  const ns='http://www.w3.org/2000/svg', S=(t,a)=>{const e=document.createElementNS(ns,t);for(const[k,v]of Object.entries(a))e.setAttribute(k,v);return e;};
+  const all=series.flatMap(s=>s.vals.filter(v=>v!=null));
+  if(!all.length){ svg.innerHTML=`<text x="50%" y="50%" text-anchor="middle" fill="${css('--muted')}">${note||'此條件無資料'}</text>`; return; }
+  const W=svg.clientWidth||900,H=340,m={t:16,r:64,b:36,l:64}; svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  const ymax=Math.max(...all)*1.08||1, n=labels.length;
+  const x=i=>m.l+(n>1?i/(n-1):0.5)*(W-m.l-m.r), yy=v=>m.t+(1-v/ymax)*(H-m.t-m.b);
+  for(let i=0;i<=5;i++){const v=ymax/5*i; svg.append(S('line',{x1:m.l,x2:W-m.r,y1:yy(v),y2:yy(v),stroke:css('--grid')})); const t=S('text',{x:m.l-8,y:yy(v)+4,'text-anchor':'end',fill:css('--muted'),'font-size':11}); t.textContent=v>=10000?(v/10000).toFixed(1)+'萬':Math.round(v).toLocaleString(); svg.append(t);}
+  svg.append(S('line',{x1:m.l,x2:W-m.r,y1:yy(0),y2:yy(0),stroke:css('--axis')}));
+  const step=Math.ceil(n/12); labels.forEach((l,i)=>{ if(i%step&&i!==n-1)return; const t=S('text',{x:x(i),y:H-m.b+18,'text-anchor':'middle',fill:css('--muted'),'font-size':11}); t.textContent=l; svg.append(t); });
+  for(const s of series){ let seg=[],cur=[]; s.vals.forEach((v,i)=>{ if(v!=null)cur.push([i,v]); else if(cur.length){seg.push(cur);cur=[];} }); if(cur.length)seg.push(cur);
+    seg.forEach(sg=>svg.append(S('path',{d:sg.map((p,j)=>(j?'L':'M')+x(p[0])+','+yy(p[1])).join(' '),fill:'none',stroke:s.color,'stroke-width':2,'stroke-dasharray':s.dash?'5 4':'none','stroke-linejoin':'round','stroke-linecap':'round'})));
+    if(n<=40) s.vals.forEach((v,i)=>{ if(v!=null) svg.append(S('circle',{cx:x(i),cy:yy(v),r:3,fill:s.color,stroke:css('--surface'),'stroke-width':1.5})); });
+    const li=s.vals.map((v,i)=>v!=null?i:-1).filter(i=>i>=0).pop(); if(li!=null&&series.length<=4){const t=S('text',{x:x(li)+6,y:yy(s.vals[li])+4,fill:css('--ink2'),'font-size':11});t.textContent=fmt(Math.round(s.vals[li]));svg.append(t);}
+  }
+  const cross=S('line',{y1:m.t,y2:H-m.b,stroke:css('--axis'),visibility:'hidden'}); svg.append(cross);
+  svg.onpointermove=e=>{ const rect=svg.getBoundingClientRect(); const px=(e.clientX-rect.left)*W/rect.width; let bi=0,bd=1e9; labels.forEach((l,i)=>{const d=Math.abs(x(i)-px);if(d<bd){bd=d;bi=i;}}); cross.setAttribute('x1',x(bi));cross.setAttribute('x2',x(bi));cross.setAttribute('visibility','visible');
+    tip.innerHTML=''; tip.append(el('div',{},el('b',{},labels[bi]))); series.forEach(s=>{const v=s.vals[bi]; tip.append(el('div',{},el('span',{class:'k',style:`background:${s.color}`}),el('b',{},v!=null?fmt(v):'—'),el('span',{style:'color:var(--ink2)'},' '+s.name)));});
+    tip.style.display='block'; const cr=svg.closest('.chartcard').getBoundingClientRect(); let lx=e.clientX-cr.left+12; if(lx+tip.offsetWidth>cr.width-8)lx=e.clientX-cr.left-tip.offsetWidth-12; tip.style.left=lx+'px'; tip.style.top=(e.clientY-cr.top-10)+'px'; };
+  svg.onpointerleave=()=>{tip.style.display='none';cross.setAttribute('visibility','hidden');};
+}
+function mmLegend(box,series){ box.innerHTML=''; series.forEach(s=>box.append(el('span',{style:`color:${s.color}`},el('i',{style:s.dash?'background:none;border-top:2px dashed currentColor;height:0':''}),el('span',{style:'color:var(--ink2)'},s.name)))); }
+function mmKpi(box,kind,scopes){
+  box.innerHTML=''; const ps=mmPeriods(kind,'Q');
+  for(const sc of scopes){ const p=[...ps].reverse().find(p=>mmVal(kind,sc,p,{src:'file'})!=null); if(!p)continue; const v=mmVal(kind,sc,p,{src:'file'}), v0=mmVal(kind,sc,p-10,{src:'file'});
+    const d=v0!=null?v-v0:null; box.append(el('div',{class:'card'},el('div',{class:'sub'},`${sc}・${plabLong(p)}${mm.some(r=>r.kind===kind&&r.annual&&pk(r.year,r.q)===p)?'（年底）':''}`),el('div',{style:'font-size:24px;font-weight:600;font-variant-numeric:tabular-nums'},fmt(Math.round(v))+' 人'),el('div',{class:'note'},d==null?'無前一年同期資料':`較前一年同期 ${d>=0?'+':''}${fmt(Math.round(d))} 人（${d>=0?'+':''}${(d/v0*100).toFixed(1)}%）`)));
+  }
+  const pf=[...ps].reverse().find(p=>mmVal(kind,SC_IN,p,{src:'file'})!=null), py=[...ps].reverse().find(p=>mmVal(kind,SC_IN,p)!=null);
+  if(py&&pf&&py>pf){ const v=mmVal(kind,SC_IN,py), v0=mmVal(kind,SC_IN,py-10), d=v0!=null?v-v0:null;
+    box.append(el('div',{class:'card'},el('div',{class:'sub'},`${SC_IN}・${plabLong(py)}（公教人力統計年報附表6）`),el('div',{style:'font-size:24px;font-weight:600;font-variant-numeric:tabular-nums'},fmt(Math.round(v))+' 人'),el('div',{class:'note'},(d==null?'':`較前一年同期 ${d>=0?'+':''}${fmt(Math.round(d))} 人（${d>=0?'+':''}${(d/v0*100).toFixed(1)}%）；`)+'專區尚未公布分機關資料')));
+  }
+}
+function mmPeriodSelect(sel,kind){ const ps=[...new Set(mm.filter(r=>r.kind===kind&&r.rt==='機關').map(r=>pk(r.year,r.q)))].sort((a,b)=>b-a); const cur=sel.value; sel.innerHTML=''; ps.forEach(p=>sel.append(el('option',{value:p},mm.some(r=>r.kind===kind&&r.annual&&pk(r.year,r.q)===p)?`${Math.floor(p/10)}年底`:plabLong(p)))); if(cur&&ps.includes(+cur))sel.value=cur; }
+function mmTable(kind,period,q,table,count,types){
+  const t=$(table); t.innerHTML=''; const p=+period;
+  const rows=mm.filter(r=>r.kind===kind&&r.rt==='機關'&&pk(r.year,r.q)===p);
+  const by=new Map(); rows.forEach(r=>{const k=r.scope+'|'+r.agency; if(!by.has(k))by.set(k,{scope:r.scope,agency:r.agency,raw:new Set(),v:{},f:r.f}); const o=by.get(k); o.raw.add(r.raw); o.v[r.type]=(o.v[r.type]||0)+Number(r.value);});
+  const hasTypes=types&&rows.some(r=>r.type!=='合計');
+  let list=[...by.values()].map(o=>{o.total=Object.values(o.v).reduce((a,b)=>a+b,0); o.prev=mmVal(kind,o.scope,p-10,{agency:o.agency}); return o;});
+  const qq=($(q).value||'').trim(); if(qq) list=list.filter(o=>o.agency.includes(qq)||[...o.raw].some(x=>x.includes(qq)));
+  list.sort((a,b)=>(a.scope===SC_IN?0:1)-(b.scope===SC_IN?0:1)||b.total-a.total);
+  const head=['範圍','主管機關','原名'].concat(hasTypes?['行政機關','公立學校','公立醫療機構']:[]).concat(['合計','前一年同期','增減']);
+  t.append(el('thead',{},el('tr',{},head.map(h=>el('th',{class:['範圍','主管機關','原名'].includes(h)?'':'num'},h)))));
+  const tb=el('tbody'); const n=x=>x==null?'—':fmt(Math.round(x*100)/100);
+  list.forEach(o=>{ const raw=[...o.raw].join('、'); tb.append(el('tr',{},el('td',{},o.scope),el('td',{},o.agency),el('td',{class:'note'},raw!==o.agency?raw:''),
+    ...(hasTypes?['行政機關','公立學校','公立醫療機構'].map(k=>el('td',{class:'num'},n(o.v[k]))):[]),
+    el('td',{class:'num'},el('b',{},n(o.total))),el('td',{class:'num'},n(o.prev)),el('td',{class:'num'},o.prev==null?'—':((o.total-o.prev)>=0?'+':'')+n(o.total-o.prev)))); });
+  t.append(tb);
+  const f=MM.files.filter(x=>x.kind===kind&&pk(+x.period.slice(0,3),Number((x.period.match(/第(\d)季/)||[0,4])[1]))===p);
+  $(count).innerHTML=`${list.length} 個主管機關・原檔：`+f.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.scope)}</a>`).join('、');
+}
+function mmCsv(kind){
+  const head=['類別','民國年','季別','範圍','主管機關(現行)','原檔名稱','機構類型','人數','列別','來源','來源網址'];
+  const lines=[head.join(',')].concat(mm.filter(r=>r.kind===kind).map(r=>{const f=MM.files[r.f]||{}; return [r.kind,r.year,r.annual?'年底':r.q,r.scope,r.agency,r.raw,r.type,r.value,r.rt,f.name||'',f.url||''].map(v=>`"${String(v??'').replace(/"/g,'""')}"`).join(',');}));
+  const a=el('a',{href:URL.createObjectURL(new Blob(['\ufeff'+lines.join('\r\n')],{type:'text/csv'})),download:`${kind}統計_人事總處.csv`}); document.body.append(a); a.click(); a.remove();
+}
+/* 約用人員 */
+function tsDraw(){
+  const view=$('#tsview').value, ag=$('#tsagency').value, freq=$('#tsfreq').value, pt=$('#tspt').getAttribute('aria-pressed')==='true';
+  const ps=mmPeriods('約用人員',freq), labels=ps.map(plab); let series=[], title='', sub='';
+  if(ag){ const sc=mmAgencies('約用人員').find(a=>a[0]===ag)[1]; const scope=sc.has(SC_IN)?SC_IN:SC_OUT;
+    const types=['行政機關','公立學校','公立醫療機構'].filter(t=>mm.some(r=>r.kind==='約用人員'&&r.agency===ag&&r.type===t));
+    series=[{name:'合計',vals:ps.map(p=>mmVal('約用人員',scope,p,{agency:ag}))}].concat(types.length>1?types.map(t=>({name:t,vals:ps.map(p=>mmVal('約用人員',scope,p,{agency:ag,type:t}))})):[]);
+    title=`${ag}（含所屬）約用人員人數`; sub='分機關資料只到專區公布的最近一期；106年第3季以前未分機構類型。';
+  } else if(view==='type'){
+    series=['行政機關','公立學校','公立醫療機構'].map(t=>({name:t,vals:ps.map(p=>mmVal('約用人員',SC_IN,p,{type:t}))})).concat([{name:'合計',vals:ps.map(p=>mmVal('約用人員',SC_IN,p))}]);
+    title='行政院所屬約用人員：依機構類型'; sub='106年第3季起分類；113年以後取自公教人力統計年報附表6。';
+  } else {
+    series=[SC_ALL,SC_IN,SC_OUT].map(sc=>({name:sc,vals:ps.map(p=>mmVal('約用人員',sc,p))}));
+    title='中央機關約用人員人數：依範圍'; sub='行政院以外中央機關自106年第4季起公布；113年以後只有行政院所屬（年報附表6）。';
+  }
+  if(pt&&!ag) series.push({name:'部分工時（另計，行政院所屬）',dash:true,vals:ps.map(p=>mmVal('約用人員',SC_IN,p,{type:'部分工時'}))});
+  series.forEach((s,i)=>s.color=css(SERIES[i%8]));
+  $('#tstitle').textContent=title; $('#tssub').textContent=`${labels[0]||''}～${labels[labels.length-1]||''}；${sub}107年第2季起只計全日工時人員。`;
+  mmLegend($('#tslegend'),series); mmChart($('#tssvg'),$('#tstip'),labels,series);
+  mmTable('約用人員',$('#tsperiod').value,'#tsq','#tstable','#tscount',true);
+}
+/* 勞務承攬 */
+function osDraw(){
+  const ag=$('#osagency').value, freq=$('#osfreq').value; const ps=mmPeriods('勞務承攬',freq), labels=ps.map(plab); let series;
+  if(ag){ const sc=mmAgencies('勞務承攬').find(a=>a[0]===ag)[1]; const scope=sc.has(SC_IN)?SC_IN:SC_OUT; series=[{name:ag+'（含所屬）',vals:ps.map(p=>mmVal('勞務承攬',scope,p,{agency:ag}))}]; $('#ostitle').textContent=`${ag}（含所屬）勞務承攬派駐人數`; }
+  else { series=[SC_ALL,SC_IN,SC_OUT].map(sc=>({name:sc,vals:ps.map(p=>mmVal('勞務承攬',sc,p))})); $('#ostitle').textContent='中央機關勞務承攬派駐人數：依範圍'; }
+  series.forEach((s,i)=>s.color=css(SERIES[i%8]));
+  $('#ossub').textContent=`${labels[0]||''}～${labels[labels.length-1]||''}；100、101年為年底人數（圖上標於第4季），102年起按季；行政院以外中央機關自106年第4季起公布。`;
+  mmLegend($('#oslegend'),series); mmChart($('#ossvg'),$('#ostip'),labels,series);
+  /* 對照圖 */
+  const sc=$('#cmpscope').value; const cps=[...new Set(mmPeriods('勞務承攬',freq).concat(mmPeriods('約用人員',freq)))].sort((a,b)=>a-b).filter(p=>mmVal('勞務承攬',sc,p)!=null||mmVal('約用人員',sc,p,{src:'file'})!=null);
+  const a=cps.map(p=>mmVal('約用人員',sc,p,{src:'file'})), b=cps.map(p=>mmVal('勞務承攬',sc,p));
+  const cs=[{name:'約用人員',vals:a},{name:'勞務承攬',vals:b},{name:'兩者合計',dash:true,vals:a.map((v,i)=>v!=null&&b[i]!=null?v+b[i]:null)}]; cs.forEach((s,i)=>s.color=css(SERIES[i%8]));
+  $('#cmptitle').textContent=`約用人員與勞務承攬對照（${sc}）`; mmLegend($('#cmplegend'),cs); mmChart($('#cmpsvg'),$('#cmptip'),cps.map(plab),cs);
+  mmTable('勞務承攬',$('#osperiod').value,'#osq','#ostable','#oscount',false);
+}
+function mmInit(){
+  mmAgencySelect($('#tsagency'),'約用人員'); mmAgencySelect($('#osagency'),'勞務承攬');
+  mmPeriodSelect($('#tsperiod'),'約用人員'); mmPeriodSelect($('#osperiod'),'勞務承攬');
+  mmKpi($('#tskpi'),'約用人員',[SC_ALL,SC_IN,SC_OUT]); mmKpi($('#oskpi'),'勞務承攬',[SC_ALL,SC_IN,SC_OUT]);
+  ['#tsview','#tsagency','#tsfreq','#tsperiod'].forEach(s=>$(s).onchange=tsDraw); $('#tsq').oninput=tsDraw;
+  $('#tspt').onclick=()=>{const b=$('#tspt'); b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true'); tsDraw();};
+  ['#osagency','#osfreq','#osperiod','#cmpscope'].forEach(s=>$(s).onchange=osDraw); $('#osq').oninput=osDraw;
+  $('#tscsv').onclick=()=>mmCsv('約用人員'); $('#oscsv').onclick=()=>mmCsv('勞務承攬');
+}
+window.addEventListener('resize',()=>{tsDraw();osDraw();});
+
 /* ---------- 地方樣態 ---------- */
 const lg=Array.isArray(DATA&&DATA.local_gov)?DATA.local_gov:[];
 const yes=v=>v&&/^(有|是|true)/.test(String(typeof v==='object'?v.status||v.exists||'':v));
@@ -395,7 +590,7 @@ function renderReports(){
 ['#rpq','#rporg'].forEach(s=>$(s).addEventListener('input',renderReports));
 
 /* ---------- 啟動 ---------- */
-if(DATA){ renderLaws(); renderTimeline(); renderDrafts(); renderCmp(); hcOptions(); renderLocal(); renderReports(); showTab(initTab); }
+if(DATA){ renderLaws(); renderTimeline(); renderDrafts(); renderCmp(); hcOptions(); mmInit(); renderLocal(); renderReports(); showTab(initTab); }
 </script>
 </body>
 </html>
