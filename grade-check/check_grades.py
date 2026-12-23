@@ -2,7 +2,7 @@
 """
 官職等配置審核　規則引擎（第一版）
 
-讀總表 → 對每個機關逐條檢核「各機關職稱及官等職等員額配置準則」（114.12.4 修正）→ 輸出
+讀總表 → 對每個機關逐條檢核「各機關職稱及官等職等員額配置準則」（114.12.4 修正；第7條 115.11.25 修正）→ 輸出
   grade-check/output/check_results.json   每機關：官等計算明細、各規則結果、每列職稱列等狀態
   grade-check/output/檢核結果_全機關.csv    每機關一列的摘要
   grade-check/rules/agency_category.csv    機關類別（附表三）程式初判表（首次產生；已存在則讀取人工確認結果）
@@ -13,9 +13,9 @@
   R3  跨列官等拆算（第6條）——本身不是判定，而是 R1、R2 的計算基礎，會列出每列的拆算
   R3a 非主管官等職等不得高於副首長、幕僚長（第4條第1項第4款）
   R3b 各職稱官等職等應接續不得跳空（第4條第1項第6款）
-  R4  委任第一至三職等職稱最低員額（第7條第1項；另有 115.9.30 刪除草案）
-  R5  委四至五得列薦六員額 ≥ 委五或薦六至七職稱員額之 1/12（第7條第2項）
-  R6  未滿12人機關應置委任職稱（第7條第3項）
+  R5  委四至五得列薦六員額 ≥ 委五或薦六至七職稱員額之 1/12（第7條第1項，115.11.25 修正）
+  R6  未滿12人機關應置委任職稱（第7條第2項，115.11.25 修正）
+  （原 R4「委任第一至三職等職稱最低員額」：第7條原第1項已於 115.11.25 修正刪除，本規則停用）
   R7  薦任第七職等以下薦任非主管比率（第8條）
   R9  三級署局參議上限（第9條第2款）
   R10 中央二、三級簡任非主管 ≤ 二級單位主管×7/10（第9條第5款）
@@ -298,15 +298,8 @@ def check_agency(a, rows, cat, rules, ctx=None):
         r2 = '符合' if sw >= tho['委任'] else '不符'
         F.append(finding('R13', '111.9.23 附表三（舊制）', '舊制簡任／委任比率', f'簡任 {K}÷總數 {total}；委任 {W}÷總數 {total}', f'{sj_old}% / {sw}%',
                          f'≤{tho.get("簡任")}% / ≥{tho["委任"]}%', f'{r1} / {r2}', '', f'舊類別：{old_key}。114.12.4 前核備之編制表依第12條得於下次修編時再調整'))
-    # ---- R4 委任一至三職等（第7條第1項）
-    low13 = sum(r['拆算']['委任'] for r in rows if r['拆算']['計入'] and grades_of(r['職等']) and max(grades_of(r['職等'])) <= 3 and (r['官等'] or '').strip() == '委任')
-    if total >= 30:
-        need = 1 if total < 100 else 2
-        F.append(finding('R4', '第7條第1項', '委任第一至三職等職稱員額', '列委任且職等上限≤3之員額', str(low13), f'≥{need}', '符合' if low13 >= need else '不符', '' if low13 >= need else f'需增 {need - low13} 人',
-                         '115.9.30 銓敘部已提修正草案擬刪除本項，發布後本規則停用'))
-    else:
-        F.append(finding('R4', '第7條第1項', '委任第一至三職等職稱員額', '—', str(low13), '員額未達30人不適用', '不適用'))
-    # ---- R5 委四至五得列薦六 ≥ 1/12（第7條第2項）
+    # ---- 原 R4（委任一至三職等最低員額）：第7條原第1項已於 115.11.25 修正刪除（考臺銓一字第11500042801號令），不再檢核
+    # ---- R5 委四至五得列薦六 ≥ 1/12（第7條第1項；115.11.25 修正前為第2項）
     w45 = 0; w35 = 0; base = 0; de6 = 0
     for r in rows:
         if not r['拆算']['計入']:
@@ -324,12 +317,12 @@ def check_agency(a, rows, cat, rules, ctx=None):
     if total >= 12:
         need = math.ceil(base / 12) if base else 0
         ok = w45 >= need
-        F.append(finding('R5', '第7條第2項', '委任第四至五職等職稱員額', f'列委四至五之職稱員額 {w45}（內 {de6} 人得列薦六）；委五或薦六至七職稱員額 {base}×1/12', str(w45), f'≥{need}', '符合' if ok else '不符',
+        F.append(finding('R5', '第7條第1項', '委任第四至五職等職稱員額', f'列委四至五之職稱員額 {w45}（內 {de6} 人得列薦六）；委五或薦六至七職稱員額 {base}×1/12', str(w45), f'≥{need}', '符合' if ok else '不符',
                          '' if ok else f'需增 {need - w45} 人', ('另置委三至五職稱 ' + str(w35) + ' 人（組織結構特殊者之替代方式）' if w35 else '')))
-    # ---- R6 未滿12人
+    # ---- R6 未滿12人（第7條第2項；115.11.25 修正前為第3項）
     if 4 <= total < 12:
         has_w = W > 0
-        F.append(finding('R6', '第7條第3項', '未滿12人應置委任職稱', '委任員額', str(W), '≥1', '符合' if has_w else '不符'))
+        F.append(finding('R6', '第7條第2項', '未滿12人應置委任職稱', '委任員額', str(W), '≥1', '符合' if has_w else '不符'))
     # ---- 主管判定
     for r in rows:
         t = r['職稱']
@@ -468,21 +461,21 @@ def main():
             continue
         results.append(check_agency(ag, rows, cats[ag['機關']], rules, ctx))
     meta = {'產生': dt.datetime.now().strftime('%Y-%m-%d %H:%M'), '總表': os.path.basename(a.master), '機關數': len(results),
-            '準則版本': '114.12.4 修正', '規則清單': [l.strip() for l in __doc__.splitlines() if re.match(r'\s+[RC]\d', l)]}
+            '準則版本': '114.12.4 修正（第7條 115.11.25 修正）', '規則清單': [l.strip() for l in __doc__.splitlines() if re.match(r'\s+[RC]\d', l)]}
     json.dump({'meta': meta, 'results': results}, open(os.path.join(a.out, 'check_results.json'), 'w', encoding='utf-8'), ensure_ascii=False)
     with open(os.path.join(a.out, '檢核結果_全機關.csv'), 'w', encoding='utf-8-sig', newline='') as f:
         w = csv.writer(f)
-        w.writerow(['機關', '層級', '隸屬', '類別', '類別已確認', '定有官等員額', '委任', '薦任', '簡任', '簡任比率%', '簡任上限%', '委任比率%', '委任下限%', '不符數', '不符規則', '需確認數'] + ['R1', 'R2', 'R4', 'R5', 'R7', 'R10', 'R3a', 'R3b', 'R11', 'R13'])
+        w.writerow(['機關', '層級', '隸屬', '類別', '類別已確認', '定有官等員額', '委任', '薦任', '簡任', '簡任比率%', '簡任上限%', '委任比率%', '委任下限%', '不符數', '不符規則', '需確認數'] + ['R1', 'R2', 'R5', 'R7', 'R10', 'R3a', 'R3b', 'R11', 'R13'])
         for r in results:
             res = {f['規則']: f['結果'] for f in r['規則']}
             w.writerow([r['機關'], r['層級'], r['隸屬'], r['類別'], '是' if r['類別已確認'] else '', r['計算']['定有官等職等員額'], r['計算']['委任'], r['計算']['薦任'], r['計算']['簡任'],
-                        r['簡任比率'], r['簡任上限'], r['委任比率'], r['委任下限'], r['不符數'], r['不符規則'], r['需確認數']] + [res.get(k, '') for k in ['R1', 'R2', 'R4', 'R5', 'R7', 'R10', 'R3a', 'R3b', 'R11', 'R13']])
+                        r['簡任比率'], r['簡任上限'], r['委任比率'], r['委任下限'], r['不符數'], r['不符規則'], r['需確認數']] + [res.get(k, '') for k in ['R1', 'R2', 'R5', 'R7', 'R10', 'R3a', 'R3b', 'R11', 'R13']])
     c = collections.Counter()
     for r in results:
         for f in r['規則']:
             c[(f['規則'], f['結果'].split(' /')[0])] += 1
     print(f'檢核 {len(results)} 機關 → {a.out}/check_results.json、檢核結果_全機關.csv')
-    for rule in ['R1', 'R2', 'R3a', 'R3b', 'R4', 'R5', 'R6', 'R7', 'R9', 'R10', 'R11', 'R13'] + [f'C{i}' for i in range(2, 18)]:
+    for rule in ['R1', 'R2', 'R3a', 'R3b', 'R5', 'R6', 'R7', 'R9', 'R10', 'R11', 'R13'] + [f'C{i}' for i in range(2, 18)]:
         row = {k[1]: v for k, v in c.items() if k[0] == rule}
         if row:
             print(f'  {rule}: ' + '、'.join(f'{k}{v}' for k, v in sorted(row.items(), key=lambda kv: -kv[1])))
